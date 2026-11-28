@@ -2,9 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jamovi-zh-cn\n"
 "POT-Creation-Date: 2022-02-02 12:44+0800\n"
-"PO-Revision-Date: 2026-10-30 22:51+0000\n"
-"Last-Translator: reducedradius "
-"<137701630+flytothehighest@users.noreply.github.com>\n"
+"PO-Revision-Date: 2026-12-16 04:51+0000\n"
+"Last-Translator: Lin Weiting <xi552@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/jamovi/jamovi-i18n/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -12,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Status: production\n"
 
 #: jamovi/server/jamovi/server/column.py
@@ -117,8 +116,9 @@ msgid "{title} Initial Annotation"
 msgstr "{title} 初始注释"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:875
+#, fuzzy
 msgid "{title} module"
-msgstr ""
+msgstr "{title}模块"
 
 #: jamovi/client/analysisui/variableslistbox.js:174
 msgid "{var} not permitted. Incorrect measure or data type."
@@ -256,8 +256,9 @@ msgid "Analyses"
 msgstr "分析"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1092
+#, fuzzy
 msgid "Analyses ({count})"
-msgstr ""
+msgstr "分析({count})"
 
 #: jamovi/server/jamovi/server/engine.py
 msgid "Analyses which execute arbitrary code are not permitted in this session."
@@ -400,13 +401,15 @@ msgid "Cancel"
 msgstr "取消"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:635
+#, fuzzy
 msgid "Cancel all"
-msgstr ""
+msgstr "全部取消"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1241
 #: jamovi/client/main/auxiliary/modules/index.ts:1276
+#, fuzzy
 msgid "Cancelling"
-msgstr ""
+msgstr "正在取消"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-integer value to column '{}'"
@@ -478,8 +481,9 @@ msgid "Close preferences"
 msgstr "关闭首选项"
 
 #: jamovi/client/main/main.ts:232
+#, fuzzy
 msgid "Close Window"
-msgstr ""
+msgstr "关闭窗口"
 
 #: jamovi/client/main/ribbon/annotationtab.js:156
 msgid "Code-Block"
