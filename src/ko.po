@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-17 23:47+0000\n"
-"Last-Translator: justcontributor <kty5663@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 04:51+0000\n"
+"Last-Translator: Taejoon Park <nei@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/ko/>\n"
 "Language: ko\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: jamovi/server/jamovi/server/column.py
 msgid "'{}' is in error"
@@ -45,7 +45,7 @@ msgstr "{0} 디렉토리 내용"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:947
 msgid "{analysisCount} analyses"
-msgstr ""
+msgstr "분석 {analysisCount}개"
 
 #: jamovi/client/main/tableview.js:1164
 msgid "{columnType} columns may not be edited."
@@ -91,14 +91,13 @@ msgid "{n} sf"
 msgstr "{n} sf"
 
 #: jamovi/client/analysisui/formatdef.js:164
-#, fuzzy
 msgid "{name} variable"
-msgstr "{name} variable"
+msgstr "{name} 변수"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1254
 #: jamovi/client/main/auxiliary/modules/index.ts:1288
 msgid "{percent}%"
-msgstr ""
+msgstr "{percent}%"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:100
 msgid "{r} is not an integer"
@@ -106,42 +105,38 @@ msgstr "{r} 은(는) 정수가 아닙니다"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1505
 msgid "{title} ({analysisCount} analyses, {hiddenState})"
-msgstr ""
+msgstr "{title} (분석 {analysisCount}개, {hiddenState})"
 
 #: jamovi/client/resultsview/array.js:182
 #: jamovi/client/resultsview/group.js:129
-#, fuzzy
 msgid "{title} Initial Annotation"
-msgstr "{title} 총서 소성"
+msgstr "{title} 초기 주석"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:875
 msgid "{title} module"
 msgstr "{title} 모듈"
 
 #: jamovi/client/analysisui/variableslistbox.js:174
-#, fuzzy
 msgid "{var} not permitted. Incorrect measure or data type."
-msgstr "{var} not permitted. Incorrect measure or data type."
+msgstr ""
+"{var} 변수는 허용되지 않습니다. 측정 수준이나 데이터 유형이 올바르지 "
+"않습니다."
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:842
-#, fuzzy
 msgid "{vars} added to {list}."
-msgstr "{vars} added to {list}."
+msgstr "{list}에 {vars} 변수가 추가되었습니다."
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:844
-#, fuzzy
 msgid "{vars} items added to {list}."
-msgstr "{vars} items added to {list}."
+msgstr "{list}에 {vars}개 항목이 추가되었습니다."
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:890
-#, fuzzy
 msgid "{vars} items removed from {list}."
-msgstr "{vars} items removed from {list}."
+msgstr "{list}에서 {vars}개 항목이 제거되었습니다."
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:888
-#, fuzzy
 msgid "{vars} removed from {list}."
-msgstr "{vars}었는 {list}열 증함되었다."
+msgstr "{list}에서 {vars} 변수가 제거되었습니다."
 
 #: jamovi/client/main/ribbon/appmenu.js:262
 msgid "A change of language requires jamovi to be restarted"
@@ -153,7 +148,7 @@ msgstr "최신 버전의 jamovi가 필요합니다"
 
 #: jamovi/client/main/main.ts:224
 msgid "About {}"
-msgstr ""
+msgstr "{} 정보"
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 msgid "Accent"
@@ -178,9 +173,8 @@ msgid "Add"
 msgstr "추가"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:612
-#, fuzzy
 msgid "Add {1} items to {0}"
-msgstr "{1} 었는 소성 {0}열 증함"
+msgstr "{0}에 {1}개 항목 추가"
 
 #: jamovi/client/main/vareditor/filterwidget.js:265
 #: jamovi/client/main/vareditor/filterwidget.js:409
@@ -188,14 +182,12 @@ msgid "Add another nested filter"
 msgstr "다른 중첩된 필터 추가"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:610
-#, fuzzy
 msgid "Add item {1} to {0}"
-msgstr "{1}었는 소성 {0}열 증함"
+msgstr "{0}에 {1} 항목 추가"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:608
-#, fuzzy
 msgid "Add items to {0}"
-msgstr "Add items to {0}"
+msgstr "{0}에 항목 추가"
 
 #: jamovi/client/main/vareditor/missingvaluelist.js:46
 msgid "Add Missing Value"
@@ -210,9 +202,8 @@ msgid "Add new level"
 msgstr "새 레벨 추가"
 
 #: jamovi/client/main/ribbon/datatab.js:70
-#, fuzzy
 msgid "Add new rows"
-msgstr "Add new rows"
+msgstr "새 행 추가"
 
 #: jamovi/client/main/ribbon/datatab.js:43
 msgid "Add new variable"
@@ -264,7 +255,7 @@ msgstr "분석"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1092
 msgid "Analyses ({count})"
-msgstr ""
+msgstr "분석 ({count})"
 
 #: jamovi/server/jamovi/server/engine.py
 msgid "Analyses which execute arbitrary code are not permitted in this session."
@@ -397,7 +388,7 @@ msgstr "탐색"
 
 #: jamovi/client/analysisui/fileselector.ts:70
 msgid "Browse…"
-msgstr ""
+msgstr "찾아보기…"
 
 #: jamovi/client/main/ribbon/annotationtab.js:144
 msgid "Bullet List"
@@ -410,12 +401,12 @@ msgstr "취소"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:635
 msgid "Cancel all"
-msgstr ""
+msgstr "모두 취소"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1241
 #: jamovi/client/main/auxiliary/modules/index.ts:1276
 msgid "Cancelling"
-msgstr ""
+msgstr "취소하는 중"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-integer value to column '{}'"
@@ -488,7 +479,7 @@ msgstr "선호사항들을 닫으십시오"
 
 #: jamovi/client/main/main.ts:232
 msgid "Close Window"
-msgstr ""
+msgstr "창 닫기"
 
 #: jamovi/client/main/ribbon/annotationtab.js:156
 msgid "Code-Block"
@@ -500,7 +491,7 @@ msgstr "색상 팔레트"
 
 #: jamovi/client/analysisui/formatdef.ts:458
 msgid "Colour {hex}"
-msgstr ""
+msgstr "색상 {hex}"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 #: jamovi/server/jamovi/server/compute/transmogrifier.py
@@ -517,9 +508,8 @@ msgid "Column is not editable"
 msgstr "열을 수정할 수 없습니다"
 
 #: jamovi/client/main/ribbon/appmenu.ts:134
-#, fuzzy
 msgid "Comma"
-msgstr "일,"
+msgstr "쉼표"
 
 #: jamovi/client/main/ribbon/datatab.js:30
 #: jamovi/client/main/ribbon/variablestab.js:24
@@ -610,7 +600,7 @@ msgstr "복사"
 
 #: jamovi/client/resultsview/element.ts:312
 msgid "Copy as Image"
-msgstr ""
+msgstr "이미지로 복사"
 
 #: jamovi/client/resultsview/element.ts:206
 #: jamovi/client/resultsview/group.ts:268
@@ -1026,7 +1016,7 @@ msgstr "파일이 저장됨"
 #: jamovi/client/main/instance.ts:574
 #: jamovi/client/main/instance.ts:622
 msgid "File size exceeds session limits"
-msgstr ""
+msgstr "파일 크기가 세션 한도를 초과했습니다"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:212
 msgid "File type"
@@ -1140,7 +1130,7 @@ msgstr "함수"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:1219
 msgid "Go to {0}"
-msgstr ""
+msgstr "{0}(으)로 이동"
 
 #: jamovi/client/main/editors/operatordropdown.js:45
 msgid "Greater than"
@@ -1178,7 +1168,7 @@ msgstr "도움말"
 
 #: jamovi/client/analysisui/colorpicker.ts:61
 msgid "Hex code"
-msgstr ""
+msgstr "Hex 코드"
 
 #: jamovi/client/main/infobox.js:31
 msgid "Hi"
@@ -1186,7 +1176,7 @@ msgstr "안녕하세요"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1504
 msgid "hidden"
-msgstr ""
+msgstr "숨김"
 
 #: jamovi/client/main/ribbon/appmenu.js:77
 msgid "Hidden"
@@ -1208,7 +1198,7 @@ msgstr "필터 열 숨기기"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:138
 msgid "Hide full description"
-msgstr ""
+msgstr "전체 설명 숨기기"
 
 #: jamovi/client/main/store.js:25
 msgid "Hide library"
@@ -1362,11 +1352,11 @@ msgstr "설치된 버전을 업데이트해야 합니다"
 #: jamovi/client/main/auxiliary/modules/index.ts:1241
 #: jamovi/client/main/auxiliary/modules/index.ts:1276
 msgid "Installing"
-msgstr ""
+msgstr "설치하는 중"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:621
 msgid "Installing {count} modules"
-msgstr ""
+msgstr "모듈 {count}개 설치하는 중"
 
 #: jamovi/client/main/store/pagemodules.js:364
 msgid "Installing {module}"
@@ -1374,7 +1364,7 @@ msgstr "설치중인 {module}"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:620
 msgid "Installing 1 module"
-msgstr ""
+msgstr "모듈 1개 설치하는 중"
 
 #: jamovi/client/main/store/pagemodules.js:115
 msgid "Installing modules is not available on your plan"
@@ -1595,7 +1585,7 @@ msgstr "이름"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1042
 msgid "Needs update"
-msgstr ""
+msgstr "업데이트 필요"
 
 #: jamovi/client/main/backstage.js:1178
 #: jamovi/client/main/backstage.js:1255
