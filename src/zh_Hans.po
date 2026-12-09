@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: jamovi-zh-cn\n"
 "POT-Creation-Date: 2022-02-02 12:44+0800\n"
 "PO-Revision-Date: 2026-12-16 04:51+0000\n"
-"Last-Translator: Chengrui Zhu <zcr@email.com>\n"
+"Last-Translator: Lin Weiting <xi552@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/jamovi/jamovi-i18n/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -601,7 +601,7 @@ msgstr "复制"
 
 #: jamovi/client/resultsview/element.ts:312
 msgid "Copy as Image"
-msgstr ""
+msgstr "复制为图像"
 
 #: jamovi/client/resultsview/element.ts:206
 #: jamovi/client/resultsview/group.ts:268
@@ -1203,7 +1203,7 @@ msgstr "隐藏筛选器列"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:138
 msgid "Hide full description"
-msgstr ""
+msgstr "隐藏完整说明"
 
 #: jamovi/client/main/store.js:25
 msgid "Hide library"
@@ -1358,7 +1358,7 @@ msgstr "已安装版本需要更新"
 #: jamovi/client/main/auxiliary/modules/index.ts:1241
 #: jamovi/client/main/auxiliary/modules/index.ts:1276
 msgid "Installing"
-msgstr ""
+msgstr "正在安装"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:621
 msgid "Installing {count} modules"
