@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: jamovi-zh-cn\n"
 "POT-Creation-Date: 2022-02-02 12:44+0800\n"
 "PO-Revision-Date: 2026-12-16 04:51+0000\n"
-"Last-Translator: Lin Weiting <xi552@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Chengrui Zhu <zcr@email.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/jamovi/jamovi-i18n/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -116,9 +116,8 @@ msgid "{title} Initial Annotation"
 msgstr "{title} 初始注释"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:875
-#, fuzzy
 msgid "{title} module"
-msgstr "{title}模块"
+msgstr "{title} 模块"
 
 #: jamovi/client/analysisui/variableslistbox.js:174
 msgid "{var} not permitted. Incorrect measure or data type."
@@ -256,9 +255,8 @@ msgid "Analyses"
 msgstr "分析"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1092
-#, fuzzy
 msgid "Analyses ({count})"
-msgstr "分析({count})"
+msgstr "分析 ({count})"
 
 #: jamovi/server/jamovi/server/engine.py
 msgid "Analyses which execute arbitrary code are not permitted in this session."
@@ -390,7 +388,7 @@ msgstr "浏览"
 
 #: jamovi/client/analysisui/fileselector.ts:70
 msgid "Browse…"
-msgstr ""
+msgstr "浏览…"
 
 #: jamovi/client/main/ribbon/annotationtab.js:144
 msgid "Bullet List"
@@ -401,13 +399,11 @@ msgid "Cancel"
 msgstr "取消"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:635
-#, fuzzy
 msgid "Cancel all"
 msgstr "全部取消"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1241
 #: jamovi/client/main/auxiliary/modules/index.ts:1276
-#, fuzzy
 msgid "Cancelling"
 msgstr "正在取消"
 
@@ -481,7 +477,6 @@ msgid "Close preferences"
 msgstr "关闭首选项"
 
 #: jamovi/client/main/main.ts:232
-#, fuzzy
 msgid "Close Window"
 msgstr "关闭窗口"
 
@@ -495,7 +490,7 @@ msgstr "调色板"
 
 #: jamovi/client/analysisui/formatdef.ts:458
 msgid "Colour {hex}"
-msgstr ""
+msgstr "颜色 {hex}"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 #: jamovi/server/jamovi/server/compute/transmogrifier.py
@@ -1367,7 +1362,7 @@ msgstr ""
 
 #: jamovi/client/main/auxiliary/modules/index.ts:621
 msgid "Installing {count} modules"
-msgstr ""
+msgstr "正在安装 {count} 个模块"
 
 #: jamovi/client/main/store/pagemodules.js:364
 msgid "Installing {module}"
@@ -1556,15 +1551,15 @@ msgstr "模块安装成功"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "module is not signed"
-msgstr ""
+msgstr "模块未签名"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:45
 msgid "Module Library"
-msgstr ""
+msgstr "模块库"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "module signature is invalid"
-msgstr ""
+msgstr "模块签名无效"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "module signature is malformed"
@@ -1596,7 +1591,7 @@ msgstr "名称"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1042
 msgid "Needs update"
-msgstr ""
+msgstr "需要更新"
 
 #: jamovi/client/main/backstage.js:1176
 #: jamovi/client/main/backstage.js:1253
@@ -1627,7 +1622,7 @@ msgstr "下一个变量"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:282
 msgid "No additional modules available right now."
-msgstr ""
+msgstr "目前没有其他可用模块。"
 
 #: jamovi/client/main/ribbon/annotationtab.js:130
 msgid "No Color"
@@ -1640,7 +1635,7 @@ msgstr "没有关于此功能的可用信息"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:268
 msgid "No installed modules found."
-msgstr ""
+msgstr "未找到已安装的模块。"
 
 #: jamovi/server/jamovi/server/downloader.py
 msgid "No internet connection"
@@ -1875,7 +1870,7 @@ msgstr "分类色板"
 
 #: jamovi/client/main/main.ts:226
 msgid "Quit {}"
-msgstr ""
+msgstr "退出 {}"
 
 #: jamovi/client/main/backstage.js:980
 msgid "R data files {ext}"
@@ -1944,7 +1939,7 @@ msgstr "从 {0} 中删除 {1} 个项目"
 
 #: jamovi/client/analysisui/fileselector.ts:164
 msgid "Remove {name}"
-msgstr ""
+msgstr "移除 {name}"
 
 #: jamovi/client/main/vareditor/filterwidget.js:502
 msgid "Remove filter"
@@ -1968,7 +1963,7 @@ msgstr "需要更新版本的 jamovi"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1040
 msgid "Requires newer jamovi"
-msgstr ""
+msgstr "需要更新版本的 jamovi"
 
 #: jamovi/client/main/ribbon/appmenu.js:254
 msgid "Restart required"
@@ -2240,7 +2235,7 @@ msgstr "全选"
 
 #: jamovi/client/main/main.ts:241
 msgid "Select All"
-msgstr ""
+msgstr "全选"
 
 #: jamovi/client/main/vareditor/editorwidget.js:83
 #: jamovi/client/main/variablesview.js:63
@@ -2280,7 +2275,7 @@ msgstr "显示公式编辑器"
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:138
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:734
 msgid "Show full description"
-msgstr ""
+msgstr "显示完整说明"
 
 #: jamovi/client/main/ribbon/ribbonmenu.js:208
 msgid "Show in main menu"
@@ -2305,7 +2300,7 @@ msgstr "有效数字"
 
 #: jamovi/client/main/instance.ts:479
 msgid "Sorry"
-msgstr ""
+msgstr "抱歉"
 
 #: jamovi/client/main/vareditor/recodedvarwidget.js:27
 msgid "Source variable"
@@ -2500,7 +2495,7 @@ msgstr "所选变换有误，应进行编辑。"
 
 #: jamovi/client/main/instance.ts:51
 msgid "The server took too long to respond. Please try again."
-msgstr ""
+msgstr "服务器响应超时。请重试。"
 
 #: jamovi/client/main/instance.ts:52
 msgid ""
@@ -2659,7 +2654,7 @@ msgstr "无法浏览 {}"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1454
 msgid "Unable to cancel install"
-msgstr ""
+msgstr "无法取消安装"
 
 #: jamovi/client/main/main.js:745
 msgid "Unable to connect to the server"
@@ -2667,11 +2662,11 @@ msgstr "无法连接到服务器"
 
 #: jamovi/client/main/resultspanel.ts:1317
 msgid "Unable to copy"
-msgstr ""
+msgstr "无法复制"
 
 #: jamovi/client/main/main.ts:639
 msgid "Unable to export"
-msgstr ""
+msgstr "无法导出"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Unable to import {}"
