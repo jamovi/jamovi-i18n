@@ -1,15 +1,15 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-14 03:35+0000\n"
-"Last-Translator: Jonatan Nyberg <nickwick@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Swedish "
-"<https://hosted.weblate.org/projects/jamovi/jamovi-i18n/sv/>\n"
+"PO-Revision-Date: 2026-12-16 05:30+0000\n"
+"Last-Translator: Elias Markstedt <elimarx@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jamovi/jamovi-"
+"i18n/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Status: production\n"
 
 #: jamovi/server/jamovi/server/column.py
@@ -46,7 +46,7 @@ msgstr "{0} kataloginnehåll"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:947
 msgid "{analysisCount} analyses"
-msgstr ""
+msgstr "{analysisCount} analyser"
 
 #: jamovi/client/main/tableview.js:1164
 msgid "{columnType} columns may not be edited."
@@ -74,7 +74,7 @@ msgstr "{module} installerades framgångsrikt"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1471
 msgid "{module} was uninstalled successfully"
-msgstr ""
+msgstr "{module} har avinstallerats"
 
 #: jamovi/client/main/ribbon/appmenu.js:63
 #: jamovi/client/main/ribbon/appmenu.js:70
@@ -98,7 +98,7 @@ msgstr "{namn} variabel"
 #: jamovi/client/main/auxiliary/modules/index.ts:1254
 #: jamovi/client/main/auxiliary/modules/index.ts:1288
 msgid "{percent}%"
-msgstr ""
+msgstr "{percent}%"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:100
 msgid "{r} is not an integer"
@@ -106,7 +106,7 @@ msgstr "{r} är inte ett heltal"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1505
 msgid "{title} ({analysisCount} analyses, {hiddenState})"
-msgstr ""
+msgstr "{title} ({analysisCount} analyser, {hiddenState})"
 
 #: jamovi/client/resultsview/array.js:182
 #: jamovi/client/resultsview/group.js:129
@@ -115,7 +115,7 @@ msgstr "Inledande anteckning"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:875
 msgid "{title} module"
-msgstr ""
+msgstr "{title} modul"
 
 #: jamovi/client/analysisui/variableslistbox.js:174
 msgid "{var} not permitted. Incorrect measure or data type."
@@ -147,7 +147,7 @@ msgstr "En nyare version av jamovi krävs"
 
 #: jamovi/client/main/main.ts:224
 msgid "About {}"
-msgstr ""
+msgstr "Om {}"
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 msgid "Accent"
@@ -256,7 +256,7 @@ msgstr "Analyser"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1092
 msgid "Analyses ({count})"
-msgstr ""
+msgstr "Analyser ({count})"
 
 #: jamovi/server/jamovi/server/engine.py
 msgid "Analyses which execute arbitrary code are not permitted in this session."
@@ -388,7 +388,7 @@ msgstr "Bläddra igenom"
 
 #: jamovi/client/analysisui/fileselector.ts:70
 msgid "Browse…"
-msgstr ""
+msgstr "Bläddra…"
 
 #: jamovi/client/main/ribbon/annotationtab.js:144
 msgid "Bullet List"
@@ -400,12 +400,12 @@ msgstr "Avbryt"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:635
 msgid "Cancel all"
-msgstr ""
+msgstr "Avbryt alla"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1241
 #: jamovi/client/main/auxiliary/modules/index.ts:1276
 msgid "Cancelling"
-msgstr ""
+msgstr "Avbryter"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-integer value to column '{}'"
@@ -480,7 +480,7 @@ msgstr "Stäng preferenser"
 
 #: jamovi/client/main/main.ts:232
 msgid "Close Window"
-msgstr ""
+msgstr "Stäng fönster"
 
 #: jamovi/client/main/ribbon/annotationtab.js:156
 msgid "Code-Block"
@@ -492,7 +492,7 @@ msgstr "Färgpalett"
 
 #: jamovi/client/analysisui/formatdef.ts:458
 msgid "Colour {hex}"
-msgstr ""
+msgstr "Färg {hex}"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 #: jamovi/server/jamovi/server/compute/transmogrifier.py
@@ -603,7 +603,7 @@ msgstr "Kopiera"
 
 #: jamovi/client/resultsview/element.ts:312
 msgid "Copy as Image"
-msgstr ""
+msgstr "Kopiera som bild"
 
 #: jamovi/client/resultsview/element.ts:206
 #: jamovi/client/resultsview/group.ts:268
@@ -1023,7 +1023,7 @@ msgstr "Filen är sparad"
 #: jamovi/client/main/instance.ts:574
 #: jamovi/client/main/instance.ts:622
 msgid "File size exceeds session limits"
-msgstr ""
+msgstr "Filen är för stor för den här sessionen"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:212
 msgid "File type"
@@ -1141,7 +1141,7 @@ msgstr "Funktioner"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:1219
 msgid "Go to {0}"
-msgstr ""
+msgstr "Gå till {0}"
 
 #: jamovi/client/main/editors/operatordropdown.js:45
 msgid "Greater than"
@@ -1179,7 +1179,7 @@ msgstr "Få hjälp"
 
 #: jamovi/client/analysisui/colorpicker.ts:61
 msgid "Hex code"
-msgstr ""
+msgstr "Hex-kod"
 
 #: jamovi/client/main/infobox.js:31
 msgid "Hi"
@@ -1187,7 +1187,7 @@ msgstr "Hej"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1504
 msgid "hidden"
-msgstr ""
+msgstr "gömd"
 
 #: jamovi/client/main/ribbon/appmenu.js:77
 msgid "Hidden"
@@ -1209,7 +1209,7 @@ msgstr "Göm filterkolumner"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:138
 msgid "Hide full description"
-msgstr ""
+msgstr "Dölj fullständig beskrivning"
 
 #: jamovi/client/main/store.js:25
 msgid "Hide library"
@@ -1363,11 +1363,11 @@ msgstr "Installerad version måste uppdateras"
 #: jamovi/client/main/auxiliary/modules/index.ts:1241
 #: jamovi/client/main/auxiliary/modules/index.ts:1276
 msgid "Installing"
-msgstr ""
+msgstr "Installerar"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:621
 msgid "Installing {count} modules"
-msgstr ""
+msgstr "Installerar {count} moduler"
 
 #: jamovi/client/main/store/pagemodules.js:364
 msgid "Installing {module}"
@@ -1375,7 +1375,7 @@ msgstr "Installerar {module}"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:620
 msgid "Installing 1 module"
-msgstr ""
+msgstr "Installerar 1 modul"
 
 #: jamovi/client/main/store/pagemodules.js:115
 msgid "Installing modules is not available on your plan"
@@ -1556,19 +1556,19 @@ msgstr "Modulen installerad"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "module is not signed"
-msgstr ""
+msgstr "modul är inte signerad"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:45
 msgid "Module Library"
-msgstr ""
+msgstr "Modulbibliotek"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "module signature is invalid"
-msgstr ""
+msgstr "modulens signatur är ogiltig"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "module signature is malformed"
-msgstr ""
+msgstr "modulens signatur har fel format"
 
 #: jamovi/client/main/store/pagemodules.js:217
 msgid "Module uninstalled"
@@ -1596,7 +1596,7 @@ msgstr "Namn"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1042
 msgid "Needs update"
-msgstr ""
+msgstr "Behöver uppdatering"
 
 #: jamovi/client/main/backstage.js:1176
 #: jamovi/client/main/backstage.js:1253
@@ -1627,7 +1627,7 @@ msgstr "Nästa variabel"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:282
 msgid "No additional modules available right now."
-msgstr ""
+msgstr "Det finns inga fler moduler tillgängliga just nu."
 
 #: jamovi/client/main/ribbon/annotationtab.js:130
 msgid "No Color"
@@ -1640,7 +1640,7 @@ msgstr "Ingen information om denna funktion är tillgänglig"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:268
 msgid "No installed modules found."
-msgstr ""
+msgstr "Inga installerade moduler hittades."
 
 #: jamovi/server/jamovi/server/downloader.py
 msgid "No internet connection"
@@ -1673,7 +1673,7 @@ msgstr "Ingen"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "not a valid module file"
-msgstr ""
+msgstr "ogiltig modulfil"
 
 #: jamovi/client/main/editors/operatordropdown.js:43
 msgid "Not equal to"
@@ -1760,7 +1760,7 @@ msgstr "Öppna huvudmenyn"
 #: jamovi/client/main/backstage.ts:240
 #: jamovi/client/main/resultspanel.ts:1223
 msgid "OpenDocument Text {ext}"
-msgstr ""
+msgstr "OpenDocument-text {ext}"
 
 #: jamovi/client/main/backstage.js:1704
 #: jamovi/client/main/instance.js:236
@@ -1880,7 +1880,7 @@ msgstr "kvalitativt"
 
 #: jamovi/client/main/main.ts:226
 msgid "Quit {}"
-msgstr ""
+msgstr "Avsluta {}"
 
 #: jamovi/client/main/backstage.js:980
 msgid "R data files {ext}"
@@ -1949,7 +1949,7 @@ msgstr "Ta bort {1} objekt från {0}"
 
 #: jamovi/client/analysisui/fileselector.ts:164
 msgid "Remove {name}"
-msgstr ""
+msgstr "Ta bort {name}"
 
 #: jamovi/client/main/vareditor/filterwidget.js:502
 msgid "Remove filter"
@@ -1973,7 +1973,7 @@ msgstr "Kräver en nyare version av jamovi"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1040
 msgid "Requires newer jamovi"
-msgstr ""
+msgstr "Kräver nyare jamovi"
 
 #: jamovi/client/main/ribbon/appmenu.js:254
 msgid "Restart required"
@@ -2250,7 +2250,7 @@ msgstr "Välj alla"
 
 #: jamovi/client/main/main.ts:241
 msgid "Select All"
-msgstr ""
+msgstr "Välj alla"
 
 #: jamovi/client/main/vareditor/editorwidget.js:83
 #: jamovi/client/main/variablesview.js:63
@@ -2291,7 +2291,7 @@ msgstr "Visa formelredigering"
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:138
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:734
 msgid "Show full description"
-msgstr ""
+msgstr "Visa fullständig beskrivning"
 
 #: jamovi/client/main/ribbon/ribbonmenu.js:208
 msgid "Show in main menu"
@@ -2316,7 +2316,7 @@ msgstr "värdesiffra"
 
 #: jamovi/client/main/instance.ts:479
 msgid "Sorry"
-msgstr ""
+msgstr "Ursäkta"
 
 #: jamovi/client/main/vareditor/recodedvarwidget.js:27
 msgid "Source variable"
@@ -2415,7 +2415,7 @@ msgstr "Textfärg"
 
 #: jamovi/client/main/instance.ts:362
 msgid "The connection to the session has been lost"
-msgstr ""
+msgstr "Anslutningen till sessionen har brutits"
 
 #: jamovi/client/main/resultspanel.js:682
 #: jamovi/client/main/resultspanel.js:784
@@ -2521,13 +2521,15 @@ msgstr "Den valda transformationen innehåller fel och bör redigeras."
 
 #: jamovi/client/main/instance.ts:51
 msgid "The server took too long to respond. Please try again."
-msgstr ""
+msgstr "Det tog för lång tid för servern att svara. Försök igen."
 
 #: jamovi/client/main/instance.ts:52
 msgid ""
 "The upload took too long to complete. Please try again with a faster "
 "connection, or a smaller file."
 msgstr ""
+"Uppladdningen tog för lång tid. Försök igen med en snabbare anslutning eller "
+"en mindre fil."
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:134
 msgid "The value in the provided values at index."
@@ -2558,7 +2560,7 @@ msgstr "Denna PC"
 
 #: jamovi/client/analysisui/fileselector.ts:172
 msgid "This file needs to be re-selected"
-msgstr ""
+msgstr "Välj filen igen"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:242
 msgid "This is a data variable."
@@ -2587,7 +2589,7 @@ msgstr "Denna session är begränsad till {} kolumner"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "This session is limited to {} MB of files"
-msgstr ""
+msgstr "Sessionen är begränsad till {} MB filer"
 
 #: jamovi/server/jamovi/server/instance.py
 #: jamovi/server/jamovi/server/instancemodel.py
@@ -2686,7 +2688,7 @@ msgstr "Det går inte att bläddra {}"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1454
 msgid "Unable to cancel install"
-msgstr ""
+msgstr "Kan inte avbryta installationen"
 
 #: jamovi/client/main/main.js:753
 msgid "Unable to connect to the server"
@@ -2694,11 +2696,11 @@ msgstr "Det går inte att ansluta till servern"
 
 #: jamovi/client/main/resultspanel.ts:1317
 msgid "Unable to copy"
-msgstr ""
+msgstr "Kan inte kopiera"
 
 #: jamovi/client/main/main.ts:639
 msgid "Unable to export"
-msgstr ""
+msgstr "Kan inte exportera"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Unable to import {}"
@@ -2757,7 +2759,7 @@ msgstr "Inte tillgänglig"
 
 #: jamovi/client/main/resultspanel.ts:1318
 msgid "Unavailable under Safari and iPads"
-msgstr ""
+msgstr "Inte tillgänglig på Safari eller iPad"
 
 #: jamovi/client/main/ribbon/annotationtab.js:123
 msgid "Underline"
@@ -2777,7 +2779,7 @@ msgstr "Oväntat fel"
 
 #: jamovi/client/main/backstage.ts:985
 msgid "Unexpected response"
-msgstr ""
+msgstr "Oväntat svar"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Unrecognised file format"
@@ -2794,7 +2796,7 @@ msgstr "Uppdatera"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:589
 msgid "Update all ({count})"
-msgstr ""
+msgstr "Uppdatera alla ({count})"
 
 #: jamovi/client/main/store/pagemodules.js:253
 msgid "Update module {moduleName} to version {version}"
@@ -2876,7 +2878,7 @@ msgstr "Version {v}"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1504
 msgid "visible"
-msgstr ""
+msgstr "synlig"
 
 #: jamovi/client/main/ribbon/appmenu.js:77
 msgid "Visible"
@@ -2915,7 +2917,7 @@ msgstr "Varför är detta extra steg nödvändigt?"
 #: jamovi/client/main/backstage.ts:239
 #: jamovi/client/main/resultspanel.ts:1222
 msgid "Word Document {ext}"
-msgstr ""
+msgstr "Word-dokument {ext}"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "You cannot delete rows while filtered rows are hidden"
@@ -2947,7 +2949,7 @@ msgstr "Förbindelsen är bruten. Uppdatera sidan för att fortsätta."
 
 #: jamovi/client/main/instance.ts:485
 msgid "Your session has ended. Please refresh the page to continue."
-msgstr ""
+msgstr "Din session har avslutats. Uppdatera sidan för att fortsätta."
 
 #: jamovi/client/main/utils/headeralert.js:32
 msgid "Your web browser prevented jamovi from opening a new tab"
