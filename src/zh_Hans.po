@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jamovi-zh-cn\n"
 "POT-Creation-Date: 2022-02-02 12:44+0800\n"
-"PO-Revision-Date: 2026-12-16 04:51+0000\n"
+"PO-Revision-Date: 2026-12-16 05:30+0000\n"
 "Last-Translator: Lin Weiting <xi552@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/jamovi/jamovi-i18n/zh_Hans/>\n"
@@ -388,7 +388,7 @@ msgstr "浏览"
 
 #: jamovi/client/analysisui/fileselector.ts:70
 msgid "Browse…"
-msgstr "浏览…"
+msgstr "查找…"
 
 #: jamovi/client/main/ribbon/annotationtab.js:144
 msgid "Bullet List"
@@ -490,7 +490,7 @@ msgstr "调色板"
 
 #: jamovi/client/analysisui/formatdef.ts:458
 msgid "Colour {hex}"
-msgstr "颜色 {hex}"
+msgstr "渲染{hex}"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 #: jamovi/server/jamovi/server/compute/transmogrifier.py
@@ -1362,7 +1362,7 @@ msgstr "正在安装"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:621
 msgid "Installing {count} modules"
-msgstr "正在安装 {count} 个模块"
+msgstr "正在安装{count}模块"
 
 #: jamovi/client/main/store/pagemodules.js:364
 msgid "Installing {module}"
