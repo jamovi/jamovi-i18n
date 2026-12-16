@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-16 05:31+0000\n"
-"Last-Translator: Asti Wahyuningtyas <ksj@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Stysusss <158248053+stysus@users.noreply.github.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/id/>\n"
 "Language: id\n"
@@ -123,7 +123,7 @@ msgstr "{var} tidak diizinkan, tipe tindakan atau data salah."
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:842
 msgid "{vars} added to {list}."
-msgstr "{vars} ditambahkan pada {list}"
+msgstr "{vars} ditambahkan pada {list}."
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:844
 msgid "{vars} items added to {list}."
@@ -439,7 +439,7 @@ msgstr "Tidak dapat menetapkan ke kolom ini."
 
 #: jamovi/client/main/tableview.js:75
 msgid "Cells edited"
-msgstr "Sel diedit "
+msgstr "Sel diedit"
 
 #: jamovi/client/main/ribbon/annotationtab.js:138
 msgid "Center Align"
@@ -1543,11 +1543,11 @@ msgstr "Modul hilang atau tidak kompatibel"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:244
 msgid "Missing values"
-msgstr "Missing values"
+msgstr "Kehilangan nilai"
 
 #: jamovi/client/main/editors/missingvalueeditor.js:14
 msgid "Missing Values"
-msgstr "Missing Values"
+msgstr "Kehilangan nilai"
 
 #: jamovi/client/main/store/pagemodules.js:244
 msgid "Module {moduleName} is installed"
