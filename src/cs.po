@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 05:30+0000\n"
-"Last-Translator: Josef Solin <kvokocka@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 05:31+0000\n"
+"Last-Translator: Filip Dechterenko "
+"<fidadoma@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/jamovi/jamovi-i18n/"
 "cs/>\n"
 "Language: cs\n"
@@ -78,7 +79,7 @@ msgstr "Modul {module} byl úspěšně odinstalován"
 #: jamovi/client/main/ribbon/appmenu.js:63
 #: jamovi/client/main/ribbon/appmenu.js:70
 msgid "{n} dp"
-msgstr "{n} dp"
+msgstr "{n} dm"
 
 #: jamovi/client/main/viewcontroller.js:579
 #: jamovi/client/main/viewcontroller.js:617
