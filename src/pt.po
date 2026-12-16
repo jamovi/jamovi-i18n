@@ -2,16 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jmv_app\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-06-05 04:27+0000\n"
-"Last-Translator: Jonathon Love <jon@thon.cc>\n"
-"Language-Team: Portuguese "
-"<https://hosted.weblate.org/projects/jamovi/jamovi-i18n/pt/>\n"
+"PO-Revision-Date: 2026-12-16 05:30+0000\n"
+"Last-Translator: Alessandro Samuel-Rosa <samuel-"
+"rosa@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Portuguese <https://hosted.weblate.org/projects/jamovi/jamovi-"
+"i18n/pt/>\n"
 "Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Status: production\n"
 
 #: jamovi/server/jamovi/server/column.py
@@ -32,20 +33,19 @@ msgstr "(auto)"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:261
 msgid "(current)"
-msgstr "(currente)"
+msgstr "(corrente)"
 
 #: jamovi/client/main/utils/headeralert.js:33
 msgid "(This is a quirk of Safari and iPads)"
-msgstr "(Esta é uma peculiaridade do Safari e dos iPads)"
+msgstr "(Esta é uma peculiaridade do Safari e iPads)"
 
 #: jamovi/client/main/contextmenu/contextmenus.ts:189
-#, fuzzy
 msgid "{} Options:"
-msgstr "{} Opções:"
+msgstr "{} opções:"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:448
 msgid "{0} directory contents"
-msgstr "{0} conteúdo da diretoria"
+msgstr "{0} conteúdo do diretório"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:947
 msgid "{analysisCount} analyses"
@@ -53,7 +53,7 @@ msgstr ""
 
 #: jamovi/client/main/tableview.js:1164
 msgid "{columnType} columns may not be edited."
-msgstr "Colunas {columnType} colunas não podem ser editadas."
+msgstr "Colunas {columnType}  não podem ser editadas."
 
 #: jamovi/client/analysisui/formatdef.js:116
 #: jamovi/client/analysisui/formatdef.js:271
@@ -73,7 +73,7 @@ msgstr "{m} foi desinstalado com sucesso"
 
 #: jamovi/client/main/store/pagemodules.js:369
 msgid "{module} was installed successfully"
-msgstr "{module} instalado com sucesso"
+msgstr "{module} foi instalado com sucesso"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1471
 msgid "{module} was uninstalled successfully"
@@ -122,7 +122,7 @@ msgstr ""
 
 #: jamovi/client/analysisui/variableslistbox.js:174
 msgid "{var} not permitted. Incorrect measure or data type."
-msgstr "{var} não permitida. Tipo ou medida incorreta."
+msgstr "{var} não permitida. Tipo de dado ou medida incorreta."
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:842
 msgid "{vars} added to {list}."
@@ -142,11 +142,11 @@ msgstr "{vars} removidas de {list}."
 
 #: jamovi/client/main/ribbon/appmenu.js:262
 msgid "A change of language requires jamovi to be restarted"
-msgstr "Alterar o idioma exige a reinicialização do jamovi"
+msgstr "Uma alteração de idioma exige a reinicialização do jamovi"
 
 #: jamovi/server/jamovi/server/formatio/omv.py
 msgid "A newer version of jamovi is required"
-msgstr "É necessário uma versão mais recente do jamovi"
+msgstr "Uma versão mais recente do jamovi é necessária"
 
 #: jamovi/client/main/main.ts:224
 msgid "About {}"
@@ -154,21 +154,21 @@ msgstr ""
 
 #: jamovi/client/main/ribbon/appmenu.js:99
 msgid "Accent"
-msgstr "Acentuar"
+msgstr "Acentuado"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid ""
 "Access is denied. You may not have the appropriate permissions to access "
 "this resource."
 msgstr ""
-"Acesso negado. Você pode não ter as permissões apropriadas para aceder a "
-"este recurso."
+"Acesso negado. Você pode não ter as permissões apropriadas para acessar esse "
+"recurso."
 
 #: jamovi/client/main/vareditor/filterwidget.js:380
 #: jamovi/client/main/vareditor/filterwidget.js:498
 #: jamovi/client/main/vareditor/filterwidget.js:535
 msgid "active"
-msgstr "activo"
+msgstr "ativo"
 
 #: jamovi/client/main/ribbon/datatab.js:33
 #: jamovi/client/main/ribbon/datatab.js:58
@@ -191,7 +191,7 @@ msgstr "Adicionar item {1} a {0}"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:608
 msgid "Add items to {0}"
-msgstr "Adicionar itens to {0}"
+msgstr "Adicionar itens a {0}"
 
 #: jamovi/client/main/vareditor/missingvaluelist.js:46
 msgid "Add Missing Value"
@@ -199,19 +199,19 @@ msgstr "Adicionar valor omisso"
 
 #: jamovi/client/main/vareditor/filterwidget.js:41
 msgid "Add new filter"
-msgstr "Adicionar filtro novo"
+msgstr "Adicionar novo filtro"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:46
 msgid "Add new level"
-msgstr "Adicionar nível novo"
+msgstr "Adicionar novo nível"
 
 #: jamovi/client/main/ribbon/datatab.js:70
 msgid "Add new rows"
-msgstr "Adicionar linhas novas"
+msgstr "Adicionar novas linhas"
 
 #: jamovi/client/main/ribbon/datatab.js:43
 msgid "Add new variable"
-msgstr "Adicionar variável nova"
+msgstr "Adicionar nova variável"
 
 #: jamovi/client/resultsview/element.js:134
 msgid "Add Note"
@@ -242,7 +242,7 @@ msgstr "Todos {n] modos"
 
 #: jamovi/client/main/backstage.js:454
 msgid "An online data set hosted by {hostname}"
-msgstr "Uma base de dados online hospedado por {hostname}"
+msgstr "Uma base de dados online hospedada por {hostname}"
 
 #: jamovi/client/main/main.js:128
 msgid "An unexpected error has occured, and jamovi must now close."
@@ -272,7 +272,7 @@ msgstr "Análise"
 #: jamovi/client/resultsview/heading.js:164
 #: jamovi/client/resultsview/heading.js:17
 msgid "Analysis Heading - {title}"
-msgstr "Titulo da Análise - {title}"
+msgstr "Titulo da análise - {title}"
 
 #: jamovi/client/main/vareditor/filterwidget.js:403
 msgid "and"
@@ -295,17 +295,17 @@ msgstr "Anotação para a imagem {name}"
 #: jamovi/client/resultsview/array.js:282
 #: jamovi/client/resultsview/group.js:187
 msgid "Annotation for item {name}"
-msgstr "Anotação para item {name}"
+msgstr "Anotação para o item {name}"
 
 #: jamovi/client/resultsview/array.js:278
 #: jamovi/client/resultsview/group.js:183
 msgid "Annotation for list {name}"
-msgstr "Anotação para lista {name}"
+msgstr "Anotação para a lista {name}"
 
 #: jamovi/client/resultsview/array.js:274
 #: jamovi/client/resultsview/group.js:179
 msgid "Annotation for table {name}"
-msgstr "Anotação para tabela {name}"
+msgstr "Anotação para a tabela {name}"
 
 #: jamovi/client/main/ribbon/analysetab.js:188
 msgid "ANOVA"
@@ -334,7 +334,7 @@ msgstr "Acrescentar quantas linhas?"
 #: jamovi/client/main/contextmenu/contextmenus.js:24
 #: jamovi/client/main/contextmenu/contextmenus.js:44
 msgid "Append Row..."
-msgstr "Acrescentar Linha..."
+msgstr "Acrescentar linha..."
 
 #: jamovi/client/main/variableeditor.js:173
 msgid "Apply changes"
@@ -375,7 +375,7 @@ msgstr "Definição de função errada"
 
 #: jamovi/client/main/ribbon/appmenu.js:92
 msgid "Black & white"
-msgstr "Preto & Branco"
+msgstr "Preto & branco"
 
 #: jamovi/client/main/ribbon/appmenu.js:99
 msgid "Blues"
@@ -387,7 +387,7 @@ msgstr "Negrito"
 
 #: jamovi/client/main/backstage.js:339
 msgid "Browse"
-msgstr "Procurar"
+msgstr "Navegar"
 
 #: jamovi/client/analysisui/fileselector.ts:70
 msgid "Browse…"
@@ -395,7 +395,7 @@ msgstr ""
 
 #: jamovi/client/main/ribbon/annotationtab.js:144
 msgid "Bullet List"
-msgstr "Lista de Marcadores"
+msgstr "Lista de marcadores"
 
 #: jamovi/client/main/main.js:636
 msgid "Cancel"
@@ -412,15 +412,15 @@ msgstr ""
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-integer value to column '{}'"
-msgstr "Não é possível atribuir valor não-inteiro à coluna '{}'"
+msgstr "Não é possível atribuir um valor não-inteiro à coluna '{}'"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-numeric value to column '{}'"
-msgstr "Não é possível atribuir valor não numérico à coluna '{}'"
+msgstr "Não é possível atribuir um valor não-numérico à coluna '{}'"
 
 #: jamovi/client/main/tableview.js:1219
 msgid "Cannot assign non-numeric value to column '{columnName}'"
-msgstr "Não é possível atribuir um valor não numérico à coluna '{columnName}'"
+msgstr "Não é possível atribuir um valor não-numérico à coluna '{columnName}'"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign to computed column '{}'"
@@ -468,9 +468,8 @@ msgid "Close"
 msgstr "Fechar"
 
 #: jamovi/client/main/backstage.ts:1305
-#, fuzzy
 msgid "Close file menu"
-msgstr "Fechar menu de arquivo"
+msgstr "Fechar menu de arquivos"
 
 #: jamovi/client/main/main.ts:311
 msgid "Close jamovi window"
@@ -478,7 +477,7 @@ msgstr "Fecha a janela do jamovi"
 
 #: jamovi/client/main/ribbon/appmenu.js:49
 msgid "Close preferences"
-msgstr "Feche as preferências"
+msgstr "Fechar as preferências"
 
 #: jamovi/client/main/main.ts:232
 msgid "Close Window"
@@ -486,11 +485,11 @@ msgstr ""
 
 #: jamovi/client/main/ribbon/annotationtab.js:156
 msgid "Code-Block"
-msgstr "Bloco de Código"
+msgstr "Bloco de código"
 
 #: jamovi/client/main/ribbon/appmenu.js:98
 msgid "Color palette"
-msgstr "Palete de Cores"
+msgstr "Paleta de cores"
 
 #: jamovi/client/analysisui/formatdef.ts:458
 msgid "Colour {hex}"
@@ -541,18 +540,18 @@ msgstr[1] "Múltiplas variáveis calculadas ({n})"
 
 #: jamovi/client/main/main.js:744
 msgid "Connection failed"
-msgstr "A ligação falhou"
+msgstr "A conexão falhou"
 
 #: jamovi/client/main/main.js:127
 #: jamovi/client/main/main.js:134
 msgid "Connection lost"
-msgstr "Ligação perdida"
+msgstr "Conexão perdida"
 
 #: jamovi/client/main/editors/transformeditor.js:228
 #: jamovi/client/main/vareditor/datavarwidget.js:276
 #: jamovi/client/main/vareditor/measurelist.js:57
 msgid "Continuous"
-msgstr "Contínua"
+msgstr "Contínuo"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:62
 msgid "Convenience short-hand for ABS(IQR( variable ))"
@@ -560,23 +559,23 @@ msgstr "Atalho de conveniência para ABS (IQR (variável))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:64
 msgid "Convenience short-hand for ABS(Z( variable ))"
-msgstr "Atalho de conveniência para ABS (Z (variável))"
+msgstr "Atalho de conveniência para ABS(Z( variável ))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:72
 msgid "Convenience short-hand for MAX(ABSIQR( variable 1, variable 2, … ))"
-msgstr "Atalho de conveniência para MAX (ABSIQR (variável 1, variável 2, ...))"
+msgstr "Atalho de conveniência para MAX(ABSIQR( variável 1, variável 2, ... ))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:74
 msgid "Convenience short-hand for MAX(ABSZ( variable 1, variable 2, … ))"
-msgstr "Atalho de conveniência para MAX (ABSZ (variável 1, variável 2, ...))"
+msgstr "Atalho de conveniência para MAX(ABSZ( variável 1, variável 2, ... ))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:142
 msgid "Converts a number to an integer."
-msgstr "Converte um número para inteiro."
+msgstr "Converte um número para um inteiro."
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:130
 msgid "Converts text to a number (if possible)."
-msgstr "Converte texto para número (se possível)."
+msgstr "Converte um texto para um número (se possível)."
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:128
 msgid "Converts the value to text."
@@ -610,9 +609,8 @@ msgstr ""
 
 #: jamovi/client/resultsview/element.ts:206
 #: jamovi/client/resultsview/group.ts:268
-#, fuzzy
 msgid "Copy Latex"
-msgstr "Copiar Latex"
+msgstr "Copiar LaTeX"
 
 #: jamovi/client/main/tableview.js:1218
 #: jamovi/server/jamovi/server/instance.py
@@ -621,19 +619,19 @@ msgstr "Não foi possível atribuir dados"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Could not delete rows"
-msgstr "Não foi possível apagar linhas"
+msgstr "Não foi possível apagar as linhas"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Could not insert columns"
-msgstr "Não foi possível inserir colunas"
+msgstr "Não foi possível inserir as colunas"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Could not insert rows"
-msgstr "Não foi possível inserir linhas"
+msgstr "Não foi possível inserir as linhas"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Could not modify columns"
-msgstr "Não foi possível modificar as colunas"
+msgstr "Não foi possível modificar colunas"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Could not modify transform"
@@ -649,13 +647,13 @@ msgstr "Conta o número de valores não omissos"
 
 #: jamovi/client/main/vareditor/transformlist.js:20
 msgid "Create New Transform..."
-msgstr "Criar nova transformação ..."
+msgstr "Criar nova transformação..."
 
 #: jamovi/client/main/backstage.js:1029
 #: jamovi/client/main/backstage.js:1052
 #: jamovi/client/main/backstage.js:976
 msgid "CSV (Comma delimited) {ext}"
-msgstr "CSV (delimitado por vírgulas) {ext}"
+msgstr "CSV (delimitado por vírgula) {ext}"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:13
 #: jamovi/client/main/contextmenu/contextmenus.js:88
@@ -666,7 +664,7 @@ msgstr "Cortar"
 
 #: jamovi/client/main/ribbon/appmenu.js:99
 msgid "Dark2"
-msgstr "Preto2"
+msgstr "Escuro2"
 
 #: jamovi/client/main/dataset.js:1313
 #: jamovi/client/main/ribbon/datatab.js:11
@@ -675,17 +673,17 @@ msgstr "Dados"
 
 #: jamovi/client/main/backstage.js:970
 msgid "Data files"
-msgstr "Ficheiro de Dados"
+msgstr "Arquivos de dados"
 
 #: jamovi/server/jamovi/server/analyses/weights.py
 msgid "Data is unweighted"
-msgstr "Dados não ponderados"
+msgstr "Os dados não são ponderados"
 
 #: jamovi/client/main/backstage.js:1195
 #: jamovi/client/main/backstage.js:1272
 #: jamovi/client/main/utils/pathtools.js:17
 msgid "Data Library"
-msgstr "Biblioteca de Dados"
+msgstr "Biblioteca de dados"
 
 #: jamovi/client/main/statusbar/statusbar.js:9
 msgid "Data status bar"
@@ -693,7 +691,7 @@ msgstr "Barra de estado dos dados"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:31
 msgid "Data type"
-msgstr "Tipo de Dados"
+msgstr "Tipo de dados"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:108
 #: jamovi/client/main/contextmenu/contextmenus.js:58
@@ -702,8 +700,8 @@ msgstr "Tipo de Dados"
 #: jamovi/client/main/vareditor/editorwidget.js:238
 msgid "Data Variable"
 msgid_plural "Multiple Data Variables ({n})"
-msgstr[0] "Variável de Dados"
-msgstr[1] "Múltiplas Variáveis de Dados ({n})"
+msgstr[0] "Variável de dados"
+msgstr[1] "Múltiplas variáveis de dados ({n})"
 
 #: jamovi/client/main/ribbon/datatab.js:41
 msgid "Data weights"
@@ -735,55 +733,55 @@ msgstr "Omissos padrão"
 #: jamovi/client/main/ribbon/datatab.js:62
 #: jamovi/client/main/ribbon/variablestab.js:41
 msgid "Delete"
-msgstr "Apagar"
+msgstr "Deletar"
 
 #: jamovi/client/main/viewcontroller.js:273
 msgid "Delete column '{columnName}'?"
 msgid_plural "Delete {n} columns?"
-msgstr[0] "Apagar a coluna '{columnName}'?"
-msgstr[1] "Apagar {n} columas?"
+msgstr[0] "Deletar a coluna '{columnName}'?"
+msgstr[1] "Deletar {n} colunas?"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:120
 #: jamovi/client/main/contextmenu/contextmenus.js:135
 msgid "Delete Filter"
-msgstr "Apagar filtro"
+msgstr "Deletar filtro"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:28
 #: jamovi/client/main/contextmenu/contextmenus.js:49
 msgid "Delete Row"
-msgstr "Apagar linha"
+msgstr "Deletar linha"
 
 #: jamovi/client/main/viewcontroller.js:322
 msgid "Delete row {index}?"
 msgid_plural "Delete {n} rows?"
-msgstr[0] "Apagar linha {index}?"
-msgstr[1] "Apagar {n} linhas?"
+msgstr[0] "Deletar linha {index}?"
+msgstr[1] "Deletar {n} linhas?"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:28
 msgid "Delete Rows"
-msgstr "Deletar Linhas"
+msgstr "Deletar linhas"
 
 #: jamovi/client/main/ribbon/datatab.js:74
 msgid "Delete selected rows"
-msgstr "Elimina linhas selecionadas"
+msgstr "Deletar linhas selecionadas"
 
 #: jamovi/client/main/ribbon/datatab.js:63
 msgid "Delete selected variables"
-msgstr "Elimina variáveis selecionadas"
+msgstr "Deletar variáveis selecionadas"
 
 #: jamovi/client/main/vareditor/transformlistitem.js:30
 msgid "Delete transform  - {transformName}"
-msgstr "Eliminar transformação  - {transformName}"
+msgstr "Deletar transformação  - {transformName}"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:74
 msgid "Delete Variable"
 msgid_plural "Delete Variables"
-msgstr[0] "Apagar variável"
-msgstr[1] "Apagar variáveis"
+msgstr[0] "Deletar variável"
+msgstr[1] "Deletar variáveis"
 
 #: jamovi/client/main/tableview.js:77
 msgid "Deleted"
-msgstr "Apagado"
+msgstr "Deletado"
 
 #: jamovi/client/main/editors/transformeditor.js:61
 #: jamovi/client/main/vareditor/editorwidget.js:68
@@ -804,12 +802,12 @@ msgid ""
 "<b>CONTAINS(needle, haystack)</b>."
 msgstr ""
 "Determina se algum dos itens aparece em in1, in2, in3, .... Note que a "
-"maioria destes argumentos são opcionais - é possível simplesmente usar "
-"<b>CONTAINS (agulha, palheiro) </b>."
+"maioria destes argumentos são opcionais -- é possível simplesmente usar <b>"
+"CONTAINS(agulha, palheiro)</b>."
 
 #: jamovi/client/main/ribbon/appmenu.js:153
 msgid "Developer mode"
-msgstr "Modo de desenvolvimento"
+msgstr "Modo de desenvolvedor"
 
 #: jamovi/client/main/utils/pathtools.js:7
 #: jamovi/server/jamovi/server/instance.py
@@ -838,15 +836,15 @@ msgstr "Descarregar"
 #: jamovi/client/main/utils/pathtools.js:9
 #: jamovi/server/jamovi/server/instance.py
 msgid "Downloads"
-msgstr "Descarregar"
+msgstr "Descarregamentos"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:148
 msgid ""
 "Draws a sample of n from the variable. i.e. SAMPLE(var, 20), i.e. SAMPLE(1, "
 "20), i.e. SAMPLE('training', 20, 'test')"
 msgstr ""
-"Extrai uma amostra de dimensão n da variável. i.e. SAMPLE(var,20), i.e. "
-"SAMPLE(1,20), i.e. SAMPLE ('training', 20, 'test')"
+"Extrai uma amostra de dimensão n da variável. i.e. SAMPLE(var, 20), i.e. "
+"SAMPLE(1, 20), i.e. SAMPLE('treinamento', 20, 'teste')"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:154
 msgid "Draws samples from a Beta distribution."
@@ -889,7 +887,7 @@ msgstr "Editar filtros"
 
 #: jamovi/client/main/vareditor/transformlistitem.js:28
 msgid "Edit transform - {transformName}"
-msgstr "Editar transformação"
+msgstr "Editar transformação - {transformName}"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:124
 #: jamovi/client/main/contextmenu/contextmenus.js:139
@@ -908,7 +906,7 @@ msgstr "Habilitar"
 
 #: jamovi/client/main/ribbon.js:131
 msgid "Enable/disable full screen mode"
-msgstr "Ativar/desativar o modo de ecrã inteiro"
+msgstr "Habilitar/desabilitar o modo de ecrã inteiro"
 
 #: jamovi/client/main/tableview.js:1424
 #: jamovi/client/main/tableview.js:1609
@@ -922,7 +920,7 @@ msgstr "Introduzir descrição"
 #: jamovi/client/main/backstage.js:275
 #: jamovi/client/main/backstage.js:312
 msgid "Enter file name here"
-msgstr "Introduzir o nome do ficheiro"
+msgstr "Introduza o nome do arquivo aqui"
 
 #: jamovi/client/main/vareditor/datavarlevelwidget.js:93
 msgid "Enter label..."
@@ -938,7 +936,7 @@ msgstr "Introduzir nome"
 
 #: jamovi/client/resultsview/annotation.js:148
 msgid "Enter your URL here"
-msgstr "Introduzir URL aqui"
+msgstr "Introduza sua URL aqui"
 
 #: jamovi/client/main/resultspanel.js:718
 msgid "EPS Image {ext}"
@@ -991,27 +989,27 @@ msgstr "Fator"
 
 #: jamovi/client/main/main.js:169
 msgid "File"
-msgstr "Ficheiro"
+msgstr "Arquivo"
 
 #: jamovi/server/jamovi/server/formatio/exceptions.py
 msgid "File format is not supported"
-msgstr "O formato do ficheiro não é suportado"
+msgstr "O formato do arquivo não é suportado"
 
 #: jamovi/client/main/instance.js:133
 msgid "File imported"
-msgstr "Ficheiro importado"
+msgstr "Arquivo importado"
 
 #: jamovi/server/jamovi/server/formatio/exceptions.py
 msgid "File is corrupt"
-msgstr "Ficheiro danificado"
+msgstr "Arquivo danificado"
 
 #: jamovi/server/jamovi/server/formatio/omv.py
 msgid "File is corrupt (manifest is corrupt or missing)"
-msgstr "O ficheiro está danificado (o manifesto está danificado ou em falta)"
+msgstr "O arquivo está danificado (o manifesto está danificado ou em falta)"
 
 #: jamovi/server/jamovi/server/formatio/omv.py
 msgid "File is corrupt (manifest is corrupt)"
-msgstr "Ficheiro danificado (manifesto danificado)"
+msgstr "O arquivo está danificado (manifesto danificado)"
 
 #: jamovi/client/main/ribbon.js:174
 msgid "File menu"
@@ -1019,7 +1017,7 @@ msgstr "Menu do arquivo"
 
 #: jamovi/client/main/backstage.ts:1184
 msgid "File menu items"
-msgstr "Itens do menu Ficheiro"
+msgstr "Itens do menu do arquivo"
 
 #: jamovi/client/main/instance.js:403
 msgid "File Saved"
@@ -1038,7 +1036,7 @@ msgstr "Tipo do arquivo"
 
 #: jamovi/client/main/dataset.js:1322
 msgid "Filter"
-msgstr "Filtro"
+msgstr "Filtrar"
 
 #: jamovi/server/jamovi/server/instancemodel.py
 msgid "Filter {}"
@@ -1095,7 +1093,7 @@ msgstr "Focar na planilha"
 
 #: jamovi/client/main/main.ts:262
 msgid "Focus on the variable setup"
-msgstr "Foque na configuração das variáveis"
+msgstr "Focar na configuração das variáveis"
 
 #: jamovi/client/main/main.ts:248
 msgid "Focus on variable list"
@@ -1129,19 +1127,19 @@ msgstr "Frequências"
 #: jamovi/server/jamovi/server/compute/checker.py
 #: jamovi/server/jamovi/server/compute/nodes.py
 msgid "Function {}() does not exist"
-msgstr "Função {} () não existe"
+msgstr "Função {}() não existe"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 msgid "Function {}() requires atleast {} argument{}"
-msgstr "A função {} () requer pelo menos {} argumento {}"
+msgstr "A função {}() requer pelo menos {} argumento{}"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 msgid "Function {}() requires between {} and {} arguments"
-msgstr "A função {} () requer entre {} e {} argumentos"
+msgstr "A função {}() requer entre {} e {} argumentos"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 msgid "Function {}() takes {} argument{}"
-msgstr "A função {} () requer entre {} e {} argumentos"
+msgstr "A função {}() requer entre {} e {} argumentos"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:180
 msgid "Functions"
@@ -1157,7 +1155,7 @@ msgstr "Maior que"
 
 #: jamovi/client/main/editors/operatordropdown.js:49
 msgid "Greater than or equal to"
-msgstr "Maior ou igual que"
+msgstr "Maior ou igual a"
 
 #: jamovi/client/main/ribbon/appmenu.js:99
 msgid "Greens"
@@ -1165,7 +1163,7 @@ msgstr "Verdes"
 
 #: jamovi/client/main/ribbon/appmenu.js:99
 msgid "Greys"
-msgstr "Cinzentos"
+msgstr "Cinzas"
 
 #: jamovi/client/resultsview/array.js:73
 #: jamovi/client/resultsview/group.js:73
@@ -1189,8 +1187,8 @@ msgstr "Ajuda"
 msgid "Hex code"
 msgstr ""
 
-#: jamovi/client/main/infobox.js:34
 #. ????
+#: jamovi/client/main/infobox.js:34
 msgid "Hi"
 msgstr "Hi"
 
@@ -1210,11 +1208,11 @@ msgstr "Esconder"
 
 #: jamovi/client/main/main.ts:238
 msgid "Hide analysis options"
-msgstr "Ocultar opções das análises"
+msgstr "Esconder opções de análise"
 
 #: jamovi/client/main/vareditor/filterwidget.js:71
 msgid "Hide filter columns"
-msgstr "Ocultar as colunas de filtro"
+msgstr "Esconder colunas de filtro"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:138
 msgid "Hide full description"
@@ -1222,11 +1220,11 @@ msgstr ""
 
 #: jamovi/client/main/store.js:25
 msgid "Hide library"
-msgstr "Ocultar biblioteca"
+msgstr "Esconder biblioteca"
 
 #: jamovi/client/main/store/pagemodules.js:271
 msgid "Hide module {moduleName} from the Analyses ribbon"
-msgstr "Ocultar módulo {moduleName} na guia Análises"
+msgstr "Esconder módulo {moduleName} na guia Análises"
 
 #: jamovi/client/analysisui/main.js:223
 msgid "Hide options"
@@ -1549,7 +1547,6 @@ msgid "Minimal"
 msgstr "Mínimo"
 
 #: jamovi/client/main/optionspanel.ts:175
-#, fuzzy
 msgid "Missing or incompatible module"
 msgstr "Módulo ausente ou incompatível"
 
@@ -1846,16 +1843,15 @@ msgid "Pin level"
 msgstr "Nível Pin"
 
 #: jamovi/client/analysisui/main.ts:331
-#, fuzzy
 msgid "Please <em>install or update</em> this module from the jamovi library."
-msgstr "Por favor, <em>instale ou atualize</em> este módulo da biblioteca do jamovi."
+msgstr ""
+"Por favor, <em>instale ou atualize</em> este módulo da biblioteca do jamovi."
 
 #: jamovi/client/main/viewcontroller.js:355
 msgid "Please use ctrl-v to paste into the spreadsheet."
 msgstr "Use Ctrl-V para colar na planilha."
 
 #: jamovi/client/resultsview/main.ts:221
-#, fuzzy
 msgid "Plot"
 msgstr "Gráfico"
 
@@ -1872,7 +1868,6 @@ msgid "PNG Image {ext}"
 msgstr "Imagem PNG {ext}"
 
 #: jamovi/client/main/resultspanel.ts:954
-#, fuzzy
 msgid "PowerPoint Slide {ext}"
 msgstr "Slide do PowerPoint {ext}"
 
@@ -1889,7 +1884,6 @@ msgid "Previous variable"
 msgstr "Variável prévia"
 
 #: jamovi/client/main/main.ts:274
-#, fuzzy
 msgid "Project Save As"
 msgstr "Salvar projeto como"
 
@@ -2412,7 +2406,7 @@ msgstr "Padrão do sistema"
 
 #: jamovi/client/main/ribbon/analysetab.js:187
 msgid "T-Tests"
-msgstr "T-Tests"
+msgstr "Testes t"
 
 #: jamovi/client/resultsview/table.js:184
 msgid "Table"
@@ -2450,7 +2444,7 @@ msgid ""
 "by pressing <em>{k}+C</em> on your keyboard"
 msgstr ""
 "O conteúdo foi preparado e pode ser copiado com o botão abaixo ou "
-"pressionando <em>{k} + C </em> no teclado"
+"pressionando <em>{k} + C </em> no seu teclado"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:238
 msgid "The current value of the variable to which this transform is applied."
@@ -2588,11 +2582,12 @@ msgid "This is a data variable."
 msgstr "Esta é uma variável de dados."
 
 #: jamovi/client/analysisui/main.ts:330
-#, fuzzy
 msgid ""
 "This module is either <em>missing or incompatible</em> with this version of "
 "jamovi."
-msgstr "Este módulo está <em>ausente ou incompatível</em> com esta versão do jamovi."
+msgstr ""
+"Este módulo está <em>ausente ou é incompatível</em> com esta versão do "
+"jamovi."
 
 #: jamovi/client/main/backstage.js:1136
 #: jamovi/client/main/backstage.js:1271
@@ -2802,7 +2797,6 @@ msgid "Unrecognised file format"
 msgstr "Formato de ficheiro não reconhecido"
 
 #: jamovi/server/jamovi/server/formatio/blank.py
-#, fuzzy
 msgid "Untitled"
 msgstr "Sem título"
 
