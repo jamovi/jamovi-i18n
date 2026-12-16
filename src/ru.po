@@ -414,7 +414,7 @@ msgstr "Невозможно присвоить столбцу '{}' нецело
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-numeric value to column '{}'"
-msgstr "Невозможно присвоить нечисловое значение столбцу '{columnName}'"
+msgstr "Невозможно присвоить нечисловое значение столбцу '{}'"
 
 #: jamovi/client/main/tableview.js:1219
 msgid "Cannot assign non-numeric value to column '{columnName}'"

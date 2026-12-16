@@ -61,7 +61,7 @@ msgstr "{list} en {lastItem}"
 #: jamovi/client/analysisui/formatdef.js:267
 #: jamovi/client/analysisui/gridtargetcontrol.js:592
 msgid "{list}, {nextItem}"
-msgstr "{lijst}, {volgendItem}"
+msgstr "{list}, {nextItem}"
 
 #: jamovi/client/main/store/pagemodules.js:312
 msgid "{m} was uninstalled successfully"

@@ -778,8 +778,8 @@ msgstr "Видалити перетворення — {transformName}"
 msgid "Delete Variable"
 msgid_plural "Delete Variables"
 msgstr[0] "Видалити змінну"
-msgstr[1] ""
-msgstr[2] ""
+msgstr[1] "Видалити змінні"
+msgstr[2] "Видалити змінні"
 
 #: jamovi/client/main/tableview.js:77
 msgid "Deleted"

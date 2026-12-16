@@ -55,7 +55,7 @@ msgstr "{columnType} 열은 편집할 수 없습니다."
 #: jamovi/client/analysisui/formatdef.js:271
 #: jamovi/client/analysisui/gridtargetcontrol.js:596
 msgid "{list} and {lastItem}"
-msgstr "{목록} 그리고 {최종항목}"
+msgstr "{list} 그리고 {lastItem}"
 
 #: jamovi/client/analysisui/formatdef.js:112
 #: jamovi/client/analysisui/formatdef.js:267
@@ -246,7 +246,7 @@ msgstr "예기치 않은 오류가 발생했고 jamovi 프로그램을 닫아야
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "An unexpected error occurred"
-msgstr "하나의 기대하지않았던오류가 발생하였습니다"
+msgstr ""
 
 #: jamovi/client/main/ribbon/analysetab.js:11
 #: jamovi/client/main/ribbon/analysetab.js:58
@@ -276,32 +276,32 @@ msgstr "그리고"
 
 #: jamovi/client/resultsview/annotation.js:168
 msgid "Annotation"
-msgstr "소성 총서"
+msgstr ""
 
 #: jamovi/client/resultsview/array.js:276
 #: jamovi/client/resultsview/group.js:181
 msgid "Annotation for group {name}"
-msgstr "구성원들을위한주석 {name}"
+msgstr ""
 
 #: jamovi/client/resultsview/array.js:280
 #: jamovi/client/resultsview/group.js:185
 msgid "Annotation for image {name}"
-msgstr "{name}었는 소성 총서"
+msgstr ""
 
 #: jamovi/client/resultsview/array.js:282
 #: jamovi/client/resultsview/group.js:187
 msgid "Annotation for item {name}"
-msgstr "아이템을위한 주석 {name}"
+msgstr ""
 
 #: jamovi/client/resultsview/array.js:278
 #: jamovi/client/resultsview/group.js:183
 msgid "Annotation for list {name}"
-msgstr "{name}었는 었는 소성 총서"
+msgstr ""
 
 #: jamovi/client/resultsview/array.js:274
 #: jamovi/client/resultsview/group.js:179
 msgid "Annotation for table {name}"
-msgstr "{name}었는 텍스트 소성 총서"
+msgstr ""
 
 #: jamovi/client/main/ribbon/analysetab.js:188
 msgid "ANOVA"
@@ -364,7 +364,7 @@ msgstr "사용가능"
 
 #: jamovi/client/analysisui/layoutsupplierview.js:147
 msgid "Available items"
-msgstr "이용가능한 품목들"
+msgstr ""
 
 #: jamovi/server/jamovi/server/compute/checker.py
 msgid "Bad function definition"
@@ -376,11 +376,11 @@ msgstr "흑백"
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 msgid "Blues"
-msgstr "블루"
+msgstr "파란색"
 
 #: jamovi/client/main/ribbon/annotationtab.js:121
 msgid "Bold"
-msgstr "대담한"
+msgstr "강조된"
 
 #: jamovi/client/main/backstage.js:341
 msgid "Browse"
@@ -501,7 +501,7 @@ msgstr "데이터셋에 ’{}’ 열이 없습니다"
 #: jamovi/client/main/viewcontroller.js:294
 msgid "Column {columnName} deleted"
 msgid_plural "{n} columns deleted"
-msgstr[0] "{n} 열들을 삭제했다"
+msgstr[0] ""
 
 #: jamovi/client/main/tableview.js:1163
 msgid "Column is not editable"
@@ -546,7 +546,7 @@ msgstr "연결 끊김"
 #: jamovi/client/main/vareditor/datavarwidget.js:276
 #: jamovi/client/main/vareditor/measurelist.js:57
 msgid "Continuous"
-msgstr "연속이다"
+msgstr "연속변수"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:62
 msgid "Convenience short-hand for ABS(IQR( variable ))"
@@ -605,7 +605,7 @@ msgstr "이미지로 복사"
 #: jamovi/client/resultsview/element.ts:206
 #: jamovi/client/resultsview/group.ts:268
 msgid "Copy Latex"
-msgstr "고무장갑 복사하십시오"
+msgstr ""
 
 #: jamovi/client/main/tableview.js:1218
 #: jamovi/server/jamovi/server/instance.py
@@ -638,7 +638,7 @@ msgstr "작업을 수행할 수 없습니다"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:179
 msgid "Counts the number of non-missing values"
-msgstr "아니-잃어버린것 값들의 숫자를 세다"
+msgstr ""
 
 #: jamovi/client/main/vareditor/transformlist.js:20
 msgid "Create New Transform..."
@@ -664,7 +664,7 @@ msgstr "검은색2"
 #: jamovi/client/main/dataset.js:1313
 #: jamovi/client/main/ribbon/datatab.js:11
 msgid "Data"
-msgstr "자료"
+msgstr "데이터"
 
 #: jamovi/client/main/backstage.js:972
 msgid "Data files"
@@ -699,7 +699,7 @@ msgstr[0] "데이터 변수"
 
 #: jamovi/client/main/ribbon/datatab.js:41
 msgid "Data weights"
-msgstr "자료 무게들"
+msgstr ""
 
 #: jamovi/client/main/vareditor/datavarwidget.js:32
 msgid "Decimal"
@@ -712,7 +712,7 @@ msgstr "소숫점 자리"
 
 #: jamovi/client/main/ribbon/appmenu.ts:133
 msgid "Decimal symbol"
-msgstr "일 원 정뱅"
+msgstr ""
 
 #: jamovi/client/main/ribbon/appmenu.js:93
 msgid "Default"
@@ -754,15 +754,15 @@ msgstr "행 삭제"
 
 #: jamovi/client/main/ribbon/datatab.js:74
 msgid "Delete selected rows"
-msgstr "선택했 행들을 삭제하싮다"
+msgstr ""
 
 #: jamovi/client/main/ribbon/datatab.js:63
 msgid "Delete selected variables"
-msgstr "선택했다 변수들을 삭제다"
+msgstr ""
 
 #: jamovi/client/main/vareditor/transformlistitem.js:30
 msgid "Delete transform  - {transformName}"
-msgstr "변종삭제  - {transformName}"
+msgstr ""
 
 #: jamovi/client/main/contextmenu/contextmenus.js:74
 msgid "Delete Variable"
@@ -813,7 +813,7 @@ msgstr "저장하지 않음"
 
 #: jamovi/client/main/ribbon/appmenu.ts:134
 msgid "Dot"
-msgstr "동"
+msgstr ""
 
 #: jamovi/client/main/backstage.js:1122
 #: jamovi/client/main/backstage.js:1224
@@ -856,7 +856,7 @@ msgstr "복제하다"
 
 #: jamovi/client/main/vareditor/transformlistitem.js:29
 msgid "Duplicate transform  - {transformName}"
-msgstr "변종복제  - {transformName}"
+msgstr ""
 
 #: jamovi/client/main/main.js:182
 #: jamovi/client/main/ribbon/annotationtab.js:114
@@ -871,11 +871,11 @@ msgstr "편집"
 
 #: jamovi/client/main/tableview.js:104
 msgid "Edit filters"
-msgstr "예내터 었는 설정 었는"
+msgstr ""
 
 #: jamovi/client/main/vareditor/transformlistitem.js:28
 msgid "Edit transform - {transformName}"
-msgstr "변종변경 - {transformName}"
+msgstr ""
 
 #: jamovi/client/main/contextmenu/contextmenus.js:124
 #: jamovi/client/main/contextmenu/contextmenus.js:139
@@ -1001,7 +1001,7 @@ msgstr "파일이 손상되었습니다 (명세서가 손상됨)"
 
 #: jamovi/client/main/ribbon.js:174
 msgid "File menu"
-msgstr "파일 었는"
+msgstr ""
 
 #: jamovi/client/main/backstage.ts:1184
 msgid "File menu items"
@@ -1070,7 +1070,7 @@ msgstr "필터는 출력 변수를 참조하지 않을 수 있습니다"
 
 #: jamovi/client/analysisui/main.ts:333
 msgid "Find module in jamovi library"
-msgstr "자모비 도서관에는 찾는 꼽개가 있어요"
+msgstr ""
 
 #: jamovi/client/main/main.ts:243
 msgid "Focus on spreadsheet"
@@ -1078,7 +1078,7 @@ msgstr "스프레드시트에 포커스 맞추기"
 
 #: jamovi/client/main/main.ts:262
 msgid "Focus on the variable setup"
-msgstr "변수 설정위 위에 집중하다"
+msgstr ""
 
 #: jamovi/client/main/main.ts:248
 msgid "Focus on variable list"
@@ -1105,7 +1105,7 @@ msgstr "수식이 잘못 지정되었습니다(동등성을 테스트하려면 �
 
 #: jamovi/client/main/ribbon/analysetab.js:190
 msgid "Frequencies"
-msgstr "빈도들"
+msgstr "빈도"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 #: jamovi/server/jamovi/server/compute/nodes.py
@@ -1142,16 +1142,16 @@ msgstr "보다 크거나 같은"
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 msgid "Greens"
-msgstr "초록색"
+msgstr "녹색"
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 msgid "Greys"
-msgstr "기대드"
+msgstr "회색"
 
 #: jamovi/client/resultsview/array.js:73
 #: jamovi/client/resultsview/group.js:73
 msgid "Group"
-msgstr "구성원들"
+msgstr "집단"
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 #: jamovi/client/main/ribbon/appmenu.js:93
@@ -1190,7 +1190,7 @@ msgstr "숨김"
 
 #: jamovi/client/main/main.ts:238
 msgid "Hide analysis options"
-msgstr "숨는 분석 선택사항들"
+msgstr ""
 
 #: jamovi/client/main/vareditor/filterwidget.js:71
 msgid "Hide filter columns"
@@ -1206,7 +1206,7 @@ msgstr "라이브러리 숨기기"
 
 #: jamovi/client/main/store/pagemodules.js:271
 msgid "Hide module {moduleName} from the Analyses ribbon"
-msgstr "숨는 꼽개 {moduleName} 로부터 분석 이쁜줄"
+msgstr ""
 
 #: jamovi/client/analysisui/main.js:223
 msgid "Hide options"
@@ -1705,12 +1705,12 @@ msgstr ""
 #: jamovi/client/main/viewcontroller.js:678
 msgid "One row appended."
 msgid_plural "{n} rows appended."
-msgstr[0] "{n}행 더해짐."
+msgstr[0] ""
 
 #: jamovi/client/main/viewcontroller.js:641
 msgid "One row inserted."
 msgid_plural "{n} rows inserted."
-msgstr[0] "{n}행삽입 됨."
+msgstr[0] ""
 
 #: jamovi/client/main/backstage.js:463
 msgid "Online data set"
@@ -1723,11 +1723,11 @@ msgstr "열기"
 
 #: jamovi/client/main/main.ts:266
 msgid "Open application menu"
-msgstr "었는 설정 었는 설이 었는"
+msgstr ""
 
 #: jamovi/client/main/main.ts:234
 msgid "Open data file"
-msgstr "소 파일 었는"
+msgstr ""
 
 #: jamovi/client/main/backstage.js:979
 msgid "Open Document (LibreOffice) {ext}"
@@ -1735,11 +1735,11 @@ msgstr "문서 열기(LibreOffice) {ext}"
 
 #: jamovi/client/main/main.ts:270
 msgid "Open the jamovi module library"
-msgstr "일반호 먹튀 소성 었는"
+msgstr ""
 
 #: jamovi/client/main/main.ts:253
 msgid "Open the main menu"
-msgstr "었는 설정 었는 설이 었는"
+msgstr ""
 
 #: jamovi/client/main/backstage.ts:214
 #: jamovi/client/main/backstage.ts:240
@@ -1788,7 +1788,7 @@ msgstr "문단"
 msgid ""
 "Parses a date, and converts it to the number of days since the 1st of "
 "January, 1970."
-msgstr "1970년 1년 1일 시도 일월 총 신례로 었는 소성로 총 신례로 었는 총 신례로 었는."
+msgstr ""
 
 #: jamovi/client/main/contextmenu/contextmenus.js:15
 #: jamovi/client/main/contextmenu/contextmenus.js:90
@@ -1814,7 +1814,7 @@ msgstr "상위 고정"
 
 #: jamovi/client/analysisui/main.ts:331
 msgid "Please <em>install or update</em> this module from the jamovi library."
-msgstr "자모비 모드를만 었는 소성로 설정하는 지도 수 없음 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/viewcontroller.js:355
 msgid "Please use ctrl-v to paste into the spreadsheet."
@@ -1822,7 +1822,7 @@ msgstr "스프레드시트에 붙여넣으려면 ctrl-v를 사용하십시오."
 
 #: jamovi/client/resultsview/main.ts:221
 msgid "Plot"
-msgstr "평내"
+msgstr ""
 
 #: jamovi/client/main/ribbon/appmenu.js:92
 msgid "Plot theme"
@@ -1838,7 +1838,7 @@ msgstr "PNG 이미지 {ext}"
 
 #: jamovi/client/main/resultspanel.ts:954
 msgid "PowerPoint Slide {ext}"
-msgstr "PowerPoint 스트 {ext}"
+msgstr ""
 
 #: jamovi/client/main/ribbon.js:132
 msgid "Preferences"
@@ -1846,7 +1846,7 @@ msgstr "환경설정"
 
 #: jamovi/client/resultsview/annotation.js:79
 msgid "Press enter to edit"
-msgstr "총 신례로 었는로 설정하는 지도 수 없음 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/variableeditor.js:51
 msgid "Previous variable"
@@ -1854,7 +1854,7 @@ msgstr "이전 변수"
 
 #: jamovi/client/main/main.ts:274
 msgid "Project Save As"
-msgstr "상영기는 너처럼 구합니다"
+msgstr ""
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 msgid "qualitative"
@@ -1923,11 +1923,11 @@ msgstr "제거"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:620
 msgid "Remove {1} from {0}"
-msgstr "삭제하십시오 {1} 에서 왔어 {0}"
+msgstr ""
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:623
 msgid "Remove {1} items from {0}"
-msgstr "삭제하십시오 {1} 품목들 에서 왔어 {0}"
+msgstr ""
 
 #: jamovi/client/analysisui/fileselector.ts:164
 msgid "Remove {name}"
@@ -1939,15 +1939,15 @@ msgstr "필터제거"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:617
 msgid "Remove items from {0}"
-msgstr "삭제하십시오 품목들 에서 왔어 {0}"
+msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:234
 msgid "Remove module {moduleName}"
-msgstr "꼽개 사기 {moduleName}"
+msgstr ""
 
 #: jamovi/client/main/vareditor/filterwidget.js:403
 msgid "Remove nested filter"
-msgstr "겹쳐졌었었던 거르게 지워"
+msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:130
 msgid "Requires a newer version of jamovi"
@@ -2094,20 +2094,20 @@ msgstr "변수의 분산을 반환합니다."
 msgid ""
 "Returns to the previously selected analysis and opens the options panel, "
 "with focus set in the options panel."
-msgstr "중하는 소성로 었는 알 씜 었다. 알 씜로 었는 소성로 설정하는 지도 수 없음 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/main.ts:302
 msgid ""
 "Returns to the previously selected analysis and shifts focus into the "
 "results output."
-msgstr "돌려보낸넔 마지막 선택했는 분석기록 자료 로 해요 . 그리고 움직이는 집중이 결과 출력에 넣어졌다."
+msgstr ""
 
 #: jamovi/client/main/main.ts:291
 #: jamovi/client/main/main.ts:307
 msgid ""
 "Returns to the previously selected analysis and shifts focus to the results "
 "output."
-msgstr "돌려보내는 이전 선택 분석 과 움직이는 집중이 위해 결과를 냅니다."
+msgstr ""
 
 #: jamovi/client/main/ribbon/annotationtab.js:139
 msgid "Right Align"
@@ -2128,7 +2128,7 @@ msgstr "각 값을 정수로 내림합니다"
 #: jamovi/client/main/viewcontroller.js:345
 msgid "row {index} deleted."
 msgid_plural "{n} rows deleted."
-msgstr[0] "{n} 행삭제."
+msgstr[0] ""
 
 #: jamovi/client/main/tableview.js:79
 msgid "Row count"
@@ -2179,7 +2179,7 @@ msgstr "저장 실패"
 
 #: jamovi/client/main/main.ts:233
 msgid "Save project"
-msgstr "었는 설정 었는"
+msgstr ""
 
 #: jamovi/client/main/instance.js:475
 msgid "Saved to '{filename}'"
@@ -2200,7 +2200,7 @@ msgstr "검색하기"
 
 #: jamovi/client/main/store/pagemodules.js:42
 msgid "Search available modules"
-msgstr "오는 먹튀 었는 유형"
+msgstr ""
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:261
 msgid "Search files"
@@ -2208,15 +2208,15 @@ msgstr "파일 검색하기"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:433
 msgid "Search for file in directory {0}"
-msgstr "{0}었는 작공로 파일 유형"
+msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:42
 msgid "Search installed modules"
-msgstr "설치받아진 꼽개 찾습니다"
+msgstr ""
 
 #: jamovi/client/analysisui/layoutsupplierview.js:172
 msgid "Search list items"
-msgstr "었는 일 반호 유형"
+msgstr ""
 
 #: jamovi/client/main/variablesview.js:48
 msgid "Search variables"
@@ -2277,7 +2277,7 @@ msgstr "메인 메뉴에 표시"
 
 #: jamovi/client/main/store/pagemodules.js:265
 msgid "Show module {moduleName} in the Analyses ribbon"
-msgstr "{moduleName}었는 소성로 돌을 었는 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/store.js:93
 msgid "Side-loading modules is not available."
@@ -2376,7 +2376,7 @@ msgstr "테이블"
 msgid ""
 "Takes a number representing the number of days since the 1st of January "
 "1970, and produces a formatted date."
-msgstr "숫자하나를 가져가다. 다시현재하는중 숫자의 날 로부터 일등의 1월 1970, 그리고 형식화된 날을 생산해내셔요."
+msgstr ""
 
 #: jamovi/client/main/vareditor/datavarwidget.js:32
 #: jamovi/client/main/vareditor/formulatoolbar.js:126
@@ -2439,11 +2439,11 @@ msgstr "제공된 값의 값 인덱스입니다."
 
 #: jamovi/client/resultsview/table.js:754
 msgid "The interaction of {0} and {1}"
-msgstr "상호작용괴 {0}{1}"
+msgstr ""
 
 #: jamovi/client/analysisui/formatdef.js:272
 msgid "The interaction of {list}"
-msgstr "상호작용은 {list}"
+msgstr ""
 
 #: jamovi/client/main/store.js:80
 msgid "The jamovi library is not available to your session."
@@ -2467,23 +2467,23 @@ msgstr "이 분석을 위한 모듈이 설치되지 않았거나, 사용할 수 
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "The remote server could not be reached"
-msgstr "원격 제공자는 도달할수없었습니다"
+msgstr ""
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "The remote server rejected the request"
-msgstr "원격제공자는 너의요청을 거절했단다"
+msgstr ""
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "The remote server reported an error"
-msgstr "원격제공자는 오류하나를 신고했다"
+msgstr ""
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "The remote server sent an unexpected response"
-msgstr "원격제공자는 기대안한답장하나를 보냈다"
+msgstr ""
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "The resource doesn't exist, or has moved (404)"
-msgstr "404는 지도 수 없음 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/vareditor/recodedvarwidget.js:284
 msgid "The selected transform is in error and should be edited."
@@ -2513,7 +2513,7 @@ msgstr "이 분석은 리소스 제한에 도달하여 종료되었습니다."
 
 #: jamovi/client/main/main.ts:912
 msgid "This data set could not be opened"
-msgstr "이 자료는 열수없서요"
+msgstr ""
 
 #: jamovi/server/jamovi/server/server.py
 msgid "This data set is no longer available"
@@ -2536,7 +2536,7 @@ msgstr "이것은 데이터 변수입니다."
 msgid ""
 "This module is either <em>missing or incompatible</em> with this version of "
 "jamovi."
-msgstr "jamovi 었는 지도 수 없음 알 씜 었다. 지도 수 없음 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/backstage.js:1138
 #: jamovi/client/main/backstage.js:1273
@@ -2578,15 +2578,15 @@ msgstr "이 변환은 오류이며 수정해야 합니다."
 
 #: jamovi/client/main/tableview.js:105
 msgid "Toggle filters visibility"
-msgstr "예내터 소성 옵는"
+msgstr ""
 
 #: jamovi/client/main/ribbon.js:199
 msgid "Toggle screen state"
-msgstr "설이 었는 소성 옵는"
+msgstr ""
 
 #: jamovi/client/main/main.ts:256
 msgid "Toggle variable setup"
-msgstr "바꾸기 변수 시작"
+msgstr ""
 
 #: jamovi/client/main/viewcontroller.js:357
 msgid "Too much data, use import instead"
@@ -2669,7 +2669,7 @@ msgstr "{}을(를) 가져올 수 없습니다"
 
 #: jamovi/client/main/store/pagemodules.js:376
 msgid "Unable to install {module}"
-msgstr "{module}었는 지도 수 없음 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:199
 #: jamovi/client/main/store/pagesideload.js:54
@@ -2762,7 +2762,7 @@ msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:253
 msgid "Update module {moduleName} to version {version}"
-msgstr "판올림 꼽개 {moduleName} 이 판으로 {version}"
+msgstr ""
 
 #: jamovi/client/main/instance.js:199
 #: jamovi/client/main/instance.js:238
@@ -2793,19 +2793,19 @@ msgstr "값이 정수 유형의 열 ‘{}’에 대해 너무 큽니다"
 
 #: jamovi/client/analysisui/formatdef.js:107
 msgid "Variable {0}"
-msgstr "{0}었는 었는"
+msgstr ""
 
 #: jamovi/client/main/vareditor/editorwidget.js:67
 msgid "Variable Description"
-msgstr "변수설명"
+msgstr ""
 
 #: jamovi/client/main/vareditor/editorwidget.js:53
 msgid "Variable Name"
-msgstr "변수성명"
+msgstr ""
 
 #: jamovi/client/main/ribbon/datatab.js:38
 msgid "Variable setup"
-msgstr "었는 일 등록"
+msgstr ""
 
 #: jamovi/client/main/editors/transformeditor.js:62
 msgid "Variable suffix"
@@ -2825,15 +2825,15 @@ msgstr "변수"
 
 #: jamovi/client/analysisui/formatdef.js:117
 msgid "Variables {list}"
-msgstr "변수들 {list}"
+msgstr ""
 
 #: jamovi/client/main/variablesview.js:41
 msgid "Variables List View"
-msgstr "변수들 목록보기"
+msgstr ""
 
 #: jamovi/client/main/variablesview.js:111
 msgid "Variables View"
-msgstr "변수들 보기"
+msgstr ""
 
 #: jamovi/client/main/ribbon/appmenu.js:176
 msgid "Version {v}"
@@ -2900,7 +2900,7 @@ msgstr "필터링된 행이 숨겨지면 필터에 영향을 주는 변환을 �
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "You do not have appropriate permissions (403)"
-msgstr "403는 지도 수 없음 알 씜 었다."
+msgstr ""
 
 #: jamovi/client/main/main.js:142
 msgid "Your connection has been lost. Please refresh the page to continue."

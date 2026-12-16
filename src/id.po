@@ -50,13 +50,13 @@ msgstr ""
 
 #: jamovi/client/main/tableview.js:1164
 msgid "{columnType} columns may not be edited."
-msgstr "{Tipekolom} kolom kemungkinan tidak dapat diedit."
+msgstr "{columnType} kolom kemungkinan tidak dapat diedit."
 
 #: jamovi/client/analysisui/formatdef.js:116
 #: jamovi/client/analysisui/formatdef.js:271
 #: jamovi/client/analysisui/gridtargetcontrol.js:596
 msgid "{list} and {lastItem}"
-msgstr "{list} dan {IteamTerakhir}"
+msgstr "{list} dan {lastItem}"
 
 #: jamovi/client/analysisui/formatdef.js:112
 #: jamovi/client/analysisui/formatdef.js:267
@@ -70,7 +70,7 @@ msgstr "{m} berhasil di uninstall"
 
 #: jamovi/client/main/store/pagemodules.js:369
 msgid "{module} was installed successfully"
-msgstr "{modul} telah sukses terinstal"
+msgstr "{module} telah sukses terinstal"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1471
 msgid "{module} was uninstalled successfully"
@@ -93,7 +93,7 @@ msgstr "{n} sf"
 
 #: jamovi/client/analysisui/formatdef.js:164
 msgid "{name} variable"
-msgstr "{nama} variabel"
+msgstr "{name} variabel"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1254
 #: jamovi/client/main/auxiliary/modules/index.ts:1288
@@ -111,7 +111,7 @@ msgstr ""
 #: jamovi/client/resultsview/array.js:182
 #: jamovi/client/resultsview/group.js:129
 msgid "{title} Initial Annotation"
-msgstr "{Judul} Inisial Anotasi"
+msgstr "{title} Inisial Anotasi"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:875
 msgid "{title} module"

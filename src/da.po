@@ -994,7 +994,7 @@ msgstr "Eksporteret"
 
 #: jamovi/client/main/instance.js:393
 msgid "Exported to '{filename}'"
-msgstr "Eksporteret til »{filnavn}«"
+msgstr "Eksporteret til »{filename}«"
 
 #: jamovi/client/main/ribbon/analysetab.js:191
 msgid "Factor"
@@ -2260,7 +2260,7 @@ msgstr "Gem projekt"
 
 #: jamovi/client/main/instance.js:407
 msgid "Saved to '{filename}'"
-msgstr "Gemt i »{filnavn}«"
+msgstr "Gemt i »{filename}«"
 
 #: jamovi/client/main/instance.js:359
 msgid "Saving"

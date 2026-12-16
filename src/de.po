@@ -2464,7 +2464,7 @@ msgstr ""
 
 #: jamovi/client/main/instance.js:421
 msgid "The file '{filename}' already exists. Overwrite this file?"
-msgstr "Die Datei „{Dateiname}“ existiert bereits. Diese Datei überschreiben?"
+msgstr "Die Datei „{filename}“ existiert bereits. Diese Datei überschreiben?"
 
 #: jamovi/server/jamovi/server/compute/messages.py
 msgid "The formula is mis-specified"

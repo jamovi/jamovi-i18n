@@ -1220,7 +1220,7 @@ msgstr "Skjul bibliotek"
 
 #: jamovi/client/main/store/pagemodules.js:271
 msgid "Hide module {moduleName} from the Analyses ribbon"
-msgstr "Skjul modul {modulnavn} fra «Analyser»-menybåndet"
+msgstr "Skjul modul {moduleName} fra «Analyser»-menybåndet"
 
 #: jamovi/client/analysisui/main.js:223
 msgid "Hide options"

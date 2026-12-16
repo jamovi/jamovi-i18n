@@ -51,7 +51,7 @@ msgstr ""
 
 #: jamovi/client/main/tableview.js:1413
 msgid "{columnType} columns may not be edited."
-msgstr "אי אפשר לערוך עמודות {columType}."
+msgstr "אי אפשר לערוך עמודות {columnType}."
 
 #: jamovi/client/analysisui/formatdef.js:116
 #: jamovi/client/analysisui/formatdef.js:271
@@ -501,7 +501,7 @@ msgstr "העמודה ”{}“ אינה קיימת במערך הנתונים"
 #: jamovi/client/main/viewcontroller.js:294
 msgid "Column {columnName} deleted"
 msgid_plural "{n} columns deleted"
-msgstr[0] "נמחקה העמודה {columName}"
+msgstr[0] "נמחקה העמודה {columnName}"
 msgstr[1] "נמחקו {n} עמודות"
 msgstr[2] "נמחקו {n} עמודות"
 msgstr[3] "נמחקו {n} עמודות"

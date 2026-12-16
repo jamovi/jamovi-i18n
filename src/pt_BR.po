@@ -240,7 +240,7 @@ msgstr "Todos {n} caminhos"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:566
 msgid "An online data set hosted by {hostname}"
-msgstr "Um conjunto de dados online hospedado por {nomedohospedeiro}"
+msgstr "Um conjunto de dados online hospedado por {hostname}"
 
 #: jamovi/client/main/main.ts:173
 msgid "An unexpected error has occured, and jamovi must now close."
@@ -501,7 +501,7 @@ msgstr "Cor {hex}"
 #: jamovi/server/jamovi/server/compute/checker.py
 #: jamovi/server/jamovi/server/compute/transmogrifier.py
 msgid "Column '{}' does not exist in the dataset"
-msgstr "Coluna '{]' não existe no conjunto de dados"
+msgstr "Coluna '{}' não existe no conjunto de dados"
 
 #: jamovi/client/main/viewcontroller.ts:313
 msgid "Column {columnName} deleted"
@@ -2500,7 +2500,7 @@ msgstr "A interação de {0} e {1}"
 
 #: jamovi/client/analysisui/formatdef.ts:182
 msgid "The interaction of {list}"
-msgstr "A interação de {lista}"
+msgstr "A interação de {list}"
 
 #: jamovi/client/main/store.ts:92
 msgid "The jamovi library is not available to your session."

@@ -66,7 +66,7 @@ msgstr "{list}, {nextItem}"
 
 #: jamovi/client/main/store/pagemodules.js:312
 msgid "{m} was uninstalled successfully"
-msgstr "{m the வெற்றிகரமாக நிறுவல் நீக்கப்பட்டது"
+msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:369
 msgid "{module} was installed successfully"
@@ -135,7 +135,7 @@ msgstr "{vars} உருப்படிகள் {list} இலிருந்த
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:888
 msgid "{vars} removed from {list}."
-msgstr "{vars} {பட்டியல் இருந்து இலிருந்து அகற்றப்பட்டது."
+msgstr ""
 
 #: jamovi/client/main/ribbon/appmenu.js:284
 msgid "A change of language requires jamovi to be restarted"
@@ -184,7 +184,7 @@ msgstr "மற்றொரு உள்ளமைக்கப்பட்ட வ�
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:610
 msgid "Add item {1} to {0}"
-msgstr "உருப்படி {1} {0 பெறுநர் க்குச் சேர்க்கவும்"
+msgstr ""
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:608
 msgid "Add items to {0}"
@@ -1972,7 +1972,7 @@ msgstr "வடிகட்டியை அகற்று"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:617
 msgid "Remove items from {0}"
-msgstr "{0 இருந்து இலிருந்து உருப்படிகளை அகற்று"
+msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:234
 msgid "Remove module {moduleName}"
@@ -2462,13 +2462,11 @@ msgid ""
 "The data is weighted by the variable {}, however this analysis does not "
 "support non-integer weights. The weights were rounded to the nearest integer."
 msgstr ""
-"தரவு {by மூலம் எடைபோடப்படுகிறது, இருப்பினும் இந்த பகுப்பாய்வு முழு எண் "
-"அல்லாத எடையை ஆதரிக்காது. எடைகள் அருகிலுள்ள முழு எண்ணுக்கு வட்டமானவை."
 
 #: jamovi/client/main/strings.ts:7
 #: jamovi/server/jamovi/server/analyses/weights.py
 msgid "The data is weighted by the variable {}."
-msgstr "தரவு {by மூலம் எடையுள்ளதாக இருக்கும்."
+msgstr ""
 
 #: jamovi/client/main/strings.ts:5
 msgid ""
@@ -2492,11 +2490,11 @@ msgstr "வழங்கப்பட்ட மதிப்புகளில் �
 
 #: jamovi/client/resultsview/table.js:754
 msgid "The interaction of {0} and {1}"
-msgstr "{0} மற்றும் {1 of இன் தொடர்பு"
+msgstr ""
 
 #: jamovi/client/analysisui/formatdef.js:272
 msgid "The interaction of {list}"
-msgstr "{பட்டியல் of இன் தொடர்பு"
+msgstr ""
 
 #: jamovi/client/main/store.js:80
 msgid "The jamovi library is not available to your session."
@@ -2621,7 +2619,7 @@ msgstr "இந்த அமர்வு இப்போது எந்த த�
 
 #: jamovi/client/main/notification.js:35
 msgid "This session will end in around {} minutes"
-msgstr "இந்த அமர்வு சுமார்}} நிமிடங்களில் முடிவடையும்"
+msgstr ""
 
 #: jamovi/client/main/notification.js:37
 msgid "This session will end in around 1 minute"
@@ -2818,7 +2816,7 @@ msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:253
 msgid "Update module {moduleName} to version {version}"
-msgstr "பதிப்பு {moduleName} க்கு தொகுதி {மாடுலென் பெயரைப் புதுப்பிக்கவும்"
+msgstr ""
 
 #: jamovi/client/main/instance.ts:217
 #: jamovi/client/main/instance.ts:257
@@ -2845,7 +2843,7 @@ msgstr "உருமாற்றத்தைப் பயன்படுத்�
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Value is too large for column '{}' of type integer"
-msgstr "வகை முழு எண் நெடுவரிசைக்கு மதிப்பு மிகப் பெரியது"
+msgstr ""
 
 #: jamovi/client/analysisui/formatdef.js:107
 msgid "Variable {0}"

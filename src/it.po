@@ -1382,7 +1382,7 @@ msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:364
 msgid "Installing {module}"
-msgstr "Installazione di {modulo}"
+msgstr "Installazione di {module}"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:620
 msgid "Installing 1 module"
@@ -1983,7 +1983,7 @@ msgstr "Rimuovere gli elementi da {0}"
 
 #: jamovi/client/main/store/pagemodules.js:234
 msgid "Remove module {moduleName}"
-msgstr "Rimuovere il modulo {nome modulo}"
+msgstr "Rimuovere il modulo {moduleName}"
 
 #: jamovi/client/main/vareditor/filterwidget.js:403
 msgid "Remove nested filter"

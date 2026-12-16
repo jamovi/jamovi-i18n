@@ -139,7 +139,7 @@ msgstr "تم ازالة عناصر {vars} من {list}"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:888
 msgid "{vars} removed from {list}."
-msgstr "تم ازالة {‏vars} من {list}."
+msgstr "تم ازالة {vars} من {list}."
 
 #: jamovi/client/main/ribbon/appmenu.js:262
 msgid "A change of language requires jamovi to be restarted"
@@ -284,7 +284,7 @@ msgstr "تعليق"
 #: jamovi/client/resultsview/array.js:276
 #: jamovi/client/resultsview/group.js:181
 msgid "Annotation for group {name}"
-msgstr "تعليق للمجموعة {group}"
+msgstr "تعليق للمجموعة {name}"
 
 #: jamovi/client/resultsview/array.js:280
 #: jamovi/client/resultsview/group.js:185

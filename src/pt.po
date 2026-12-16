@@ -238,7 +238,7 @@ msgstr "Todos"
 #: jamovi/client/analysisui/gridtargetcontrol.js:1024
 #: jamovi/client/analysisui/gridtargetcontrol.js:1025
 msgid "All {n} way"
-msgstr "Todos {n] modos"
+msgstr "Todos {n} modos"
 
 #: jamovi/client/main/backstage.js:454
 msgid "An online data set hosted by {hostname}"

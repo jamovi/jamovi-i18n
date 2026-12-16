@@ -2208,7 +2208,7 @@ msgstr "Uložit jako"
 
 #: jamovi/client/main/main.js:645
 msgid "Save changes to '{title}'?"
-msgstr "Uložit změny do '{název}'?"
+msgstr "Uložit změny do '{title}'?"
 
 #: jamovi/client/main/instance.js:506
 msgid "Save failed"
@@ -2220,7 +2220,7 @@ msgstr "Uložit projekt"
 
 #: jamovi/client/main/instance.js:475
 msgid "Saved to '{filename}'"
-msgstr "Uloženo do '{jméno souboru}'"
+msgstr "Uloženo do '{filename}'"
 
 #: jamovi/client/main/instance.js:427
 msgid "Saving"
@@ -2472,7 +2472,7 @@ msgstr ""
 
 #: jamovi/client/main/instance.js:489
 msgid "The file '{filename}' already exists. Overwrite this file?"
-msgstr "Soubor '{jméno souboru}' již existuje. Přepsat tento soubor?"
+msgstr "Soubor '{filename}' již existuje. Přepsat tento soubor?"
 
 #: jamovi/server/jamovi/server/compute/messages.py
 msgid "The formula is mis-specified"
@@ -2653,7 +2653,7 @@ msgstr "Transformovat {}"
 
 #: jamovi/client/main/tableview.js:271
 msgid "Transform: {name}"
-msgstr "Transformovat: {jméno}"
+msgstr "Transformovat: {name}"
 
 #: jamovi/client/main/tableview.js:276
 msgid "Transform: None"

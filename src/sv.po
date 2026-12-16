@@ -93,7 +93,7 @@ msgstr "{n} sf"
 
 #: jamovi/client/analysisui/formatdef.js:164
 msgid "{name} variable"
-msgstr "{namn} variabel"
+msgstr "{name} variabel"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1254
 #: jamovi/client/main/auxiliary/modules/index.ts:1288
@@ -282,27 +282,27 @@ msgstr "Annotering"
 #: jamovi/client/resultsview/array.js:276
 #: jamovi/client/resultsview/group.js:181
 msgid "Annotation for group {name}"
-msgstr "Annotering för grupp {namn}"
+msgstr "Annotering för grupp {name}"
 
 #: jamovi/client/resultsview/array.js:280
 #: jamovi/client/resultsview/group.js:185
 msgid "Annotation for image {name}"
-msgstr "Annotering för bild {namn}"
+msgstr "Annotering för bild {name}"
 
 #: jamovi/client/resultsview/array.js:282
 #: jamovi/client/resultsview/group.js:187
 msgid "Annotation for item {name}"
-msgstr "Annotering för objekt {namn}"
+msgstr "Annotering för objekt {name}"
 
 #: jamovi/client/resultsview/array.js:278
 #: jamovi/client/resultsview/group.js:183
 msgid "Annotation for list {name}"
-msgstr "Annotering för lista {namn}"
+msgstr "Annotering för lista {name}"
 
 #: jamovi/client/resultsview/array.js:274
 #: jamovi/client/resultsview/group.js:179
 msgid "Annotation for table {name}"
-msgstr "Annotering för tabell {namn}"
+msgstr "Annotering för tabell {name}"
 
 #: jamovi/client/main/ribbon/analysetab.js:188
 msgid "ANOVA"
@@ -976,7 +976,7 @@ msgstr "Exporterad"
 
 #: jamovi/client/main/instance.js:393
 msgid "Exported to '{filename}'"
-msgstr "Exporterad till ”{filnamn}”"
+msgstr "Exporterad till ”{filename}”"
 
 #: jamovi/client/main/ribbon/analysetab.js:191
 msgid "Factor"

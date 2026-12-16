@@ -182,7 +182,7 @@ msgstr "Yeni bir tabakalı filtre ekle"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:610
 msgid "Add item {1} to {0}"
-msgstr "1} öğesini {0} öğesine ekle"
+msgstr "{1} öğesini {0} öğesine ekle"
 
 #: jamovi/client/analysisui/gridtargetcontrol.js:608
 msgid "Add items to {0}"
@@ -1367,7 +1367,7 @@ msgstr ""
 
 #: jamovi/client/main/store/pagemodules.js:364
 msgid "Installing {module}"
-msgstr "{Modül} yükleniyor"
+msgstr "{module} yükleniyor"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:620
 msgid "Installing 1 module"
@@ -2471,7 +2471,7 @@ msgstr "{0} ve {1}'in etkileşimi"
 
 #: jamovi/client/analysisui/formatdef.js:272
 msgid "The interaction of {list}"
-msgstr "{liste} etkileşimi"
+msgstr "{list} etkileşimi"
 
 #: jamovi/client/main/store.js:80
 msgid "The jamovi library is not available to your session."
@@ -2698,7 +2698,7 @@ msgstr "{} içe aktarılamıyor"
 
 #: jamovi/client/main/store/pagemodules.js:376
 msgid "Unable to install {module}"
-msgstr "{Modül} yüklenemiyor"
+msgstr "{module} yüklenemiyor"
 
 #: jamovi/client/main/store/pagemodules.js:199
 #: jamovi/client/main/store/pagesideload.js:54

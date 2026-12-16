@@ -2746,7 +2746,7 @@ msgstr "Seja se bo končala v {} minutah"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "This session will end in around 1 minute"
-msgstr "Seja se bo končala v {} minuti"
+msgstr "Seja se bo končala v 1 minuti"
 
 #: jamovi/client/main/vareditor/recodedvarwidget.js:34
 msgid "This transform is in error and should be edited."
