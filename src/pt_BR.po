@@ -9,8 +9,8 @@ msgstr ""
 "<anunenmacker@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "jamovi/jamovi-i18n/pt_BR/>\n"
-"PO-Revision-Date: 2026-10-30 22:51+0000\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"PO-Revision-Date: 2026-12-16 05:31+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: jamovi/server/jamovi/server/column.py
 msgid "'{}' is in error"
@@ -51,19 +51,19 @@ msgstr "{analysisCount} análises"
 
 #: jamovi/client/main/tableview.ts:1681
 msgid "{columnType} columns may not be edited."
-msgstr "{Tipodecoluna} colunas não podem ser editadas."
+msgstr "{columnType} colunas não podem ser editadas."
 
 #: jamovi/client/analysisui/formatdef.ts:181
 #: jamovi/client/analysisui/formatdef.ts:33
 #: jamovi/client/analysisui/gridtargetcontrol.ts:723
 msgid "{list} and {lastItem}"
-msgstr "{lista} e {últimoItem}"
+msgstr "{list} e {lastItem}"
 
 #: jamovi/client/analysisui/formatdef.ts:177
 #: jamovi/client/analysisui/formatdef.ts:29
 #: jamovi/client/analysisui/gridtargetcontrol.ts:719
 msgid "{list}, {nextItem}"
-msgstr "{lista}, {próximoItem}"
+msgstr "{list}, {nextItem}"
 
 #: jamovi/client/main/store/pagemodules.ts:474
 msgid "{m} was uninstalled successfully"
@@ -71,7 +71,7 @@ msgstr "{m} foi desinstalado com sucesso"
 
 #: jamovi/client/main/store/pagemodules.ts:443
 msgid "{module} was installed successfully"
-msgstr "{módulo} foi instalado com sucesso"
+msgstr "{module} foi instalado com sucesso"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1471
 msgid "{module} was uninstalled successfully"
@@ -80,7 +80,7 @@ msgstr "{module} foi desinstalado com sucesso"
 #: jamovi/client/main/ribbon/appmenu.ts:116
 #: jamovi/client/main/ribbon/appmenu.ts:125
 msgid "{n} dp"
-msgstr "{n} casas decimais"
+msgstr "{n} dp"
 
 #: jamovi/client/main/viewcontroller.ts:638
 #: jamovi/client/main/viewcontroller.ts:682
@@ -90,11 +90,11 @@ msgstr "{n} não é um número inteiro positivo"
 #: jamovi/client/main/ribbon/appmenu.ts:116
 #: jamovi/client/main/ribbon/appmenu.ts:125
 msgid "{n} sf"
-msgstr "{n} algarismos significativos"
+msgstr "{n} sf"
 
 #: jamovi/client/analysisui/formatdef.ts:81
 msgid "{name} variable"
-msgstr "{nome} variável"
+msgstr "{name} variável"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1254
 #: jamovi/client/main/auxiliary/modules/index.ts:1288
@@ -112,7 +112,7 @@ msgstr "{title} ({analysisCount} análises, {hiddenState})"
 #: jamovi/client/resultsview/array.ts:210
 #: jamovi/client/resultsview/group.ts:151
 msgid "{title} Initial Annotation"
-msgstr "{título} Anotação Inicial"
+msgstr "{title} Anotação Inicial"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:875
 msgid "{title} module"
@@ -120,11 +120,11 @@ msgstr "{title} módulo"
 
 #: jamovi/client/analysisui/variableslistbox.ts:206
 msgid "{var} not permitted. Incorrect measure or data type."
-msgstr "{var}não permitido. Medida ou tipo de dado incorreto."
+msgstr "{var} não permitido. Medida ou tipo de dado incorreto."
 
 #: jamovi/client/analysisui/gridtargetcontrol.ts:972
 msgid "{vars} added to {list}."
-msgstr "{vars} adicionados à {lista}."
+msgstr "{vars} adicionados à {list}."
 
 #: jamovi/client/analysisui/gridtargetcontrol.ts:974
 msgid "{vars} items added to {list}."
@@ -132,11 +132,11 @@ msgstr "{vars} itens adicionados à {list}."
 
 #: jamovi/client/analysisui/gridtargetcontrol.ts:1020
 msgid "{vars} items removed from {list}."
-msgstr "{vars} itens removidos de {lista}."
+msgstr "{vars} itens removidos de {list}."
 
 #: jamovi/client/analysisui/gridtargetcontrol.ts:1018
 msgid "{vars} removed from {list}."
-msgstr "{vars} removido de {lista}."
+msgstr "{vars} removido de {list}."
 
 #: jamovi/client/main/ribbon/appmenu.ts:323
 msgid "A change of language requires jamovi to be restarted"
@@ -160,7 +160,7 @@ msgid ""
 "this resource."
 msgstr ""
 "Acesso negado. Pode ser que você não tenha as permissões necessárias para "
-"acessar esta pesquisa."
+"acessar este recurso."
 
 #: jamovi/client/main/vareditor/filterwidget.ts:421
 #: jamovi/client/main/vareditor/filterwidget.ts:569
@@ -270,7 +270,7 @@ msgstr "Análises"
 #: jamovi/client/resultsview/heading.ts:178
 #: jamovi/client/resultsview/heading.ts:36
 msgid "Analysis Heading - {title}"
-msgstr "Cabeçalho de Análises - {título}"
+msgstr "Cabeçalho de Análises - {title}"
 
 #: jamovi/client/main/vareditor/filterwidget.ts:444
 msgid "and"
@@ -283,27 +283,27 @@ msgstr "Anotação"
 #: jamovi/client/resultsview/array.ts:303
 #: jamovi/client/resultsview/group.ts:204
 msgid "Annotation for group {name}"
-msgstr "Anotação para grupo {nome}"
+msgstr "Anotação para grupo {name}"
 
 #: jamovi/client/resultsview/array.ts:307
 #: jamovi/client/resultsview/group.ts:208
 msgid "Annotation for image {name}"
-msgstr "Anotação para imagem {nome}"
+msgstr "Anotação para imagem {name}"
 
 #: jamovi/client/resultsview/array.ts:309
 #: jamovi/client/resultsview/group.ts:210
 msgid "Annotation for item {name}"
-msgstr "Anotação para item {nome}"
+msgstr "Anotação para item {name}"
 
 #: jamovi/client/resultsview/array.ts:305
 #: jamovi/client/resultsview/group.ts:206
 msgid "Annotation for list {name}"
-msgstr "Anotação para lista {nome}"
+msgstr "Anotação para lista {name}"
 
 #: jamovi/client/resultsview/array.ts:301
 #: jamovi/client/resultsview/group.ts:202
 msgid "Annotation for table {name}"
-msgstr "Anotação para tabela {nome}"
+msgstr "Anotação para tabela {name}"
 
 #: jamovi/client/main/ribbon/analysetab.ts:204
 #: jamovi/client/main/ribbon/plotstab.ts:247
@@ -379,7 +379,7 @@ msgstr "Preto & branco"
 
 #: jamovi/client/main/ribbon/appmenu.ts:176
 msgid "Blues"
-msgstr "Blues"
+msgstr "Azuis"
 
 #: jamovi/client/main/ribbon/annotationtab.ts:126
 msgid "Bold"
@@ -387,7 +387,7 @@ msgstr "Negrito"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:398
 msgid "Browse"
-msgstr "Navegar"
+msgstr "Procurar"
 
 #: jamovi/client/analysisui/fileselector.ts:70
 msgid "Browse…"
@@ -423,7 +423,7 @@ msgstr "Não é possível atribuir um valor não numérico à coluna '{}'"
 
 #: jamovi/client/main/tableview.ts:1747
 msgid "Cannot assign non-numeric value to column '{columnName}'"
-msgstr "Não é possível atribuir um valor não numérico à coluna '{Nomedacoluna}'"
+msgstr "Não é possível atribuir um valor não numérico à coluna '{columnName}'"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign to computed column '{}'"
@@ -506,7 +506,7 @@ msgstr "Coluna '{]' não existe no conjunto de dados"
 #: jamovi/client/main/viewcontroller.ts:313
 msgid "Column {columnName} deleted"
 msgid_plural "{n} columns deleted"
-msgstr[0] "Coluna {Nomedacoluna} deletada"
+msgstr[0] "Coluna {columnName} deletada"
 msgstr[1] "{n} colunas deletadas"
 
 #: jamovi/client/main/tableview.ts:1680
@@ -557,19 +557,19 @@ msgstr "Contínuo"
 
 #: jamovi/client/main/vareditor/formulatoolbar.ts:98
 msgid "Convenience short-hand for ABS(IQR( variable ))"
-msgstr "Abreviação conveniente para ABS(AIQ( variável ))"
+msgstr "Atálho prático para ABS(AIQ( variable ))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.ts:99
 msgid "Convenience short-hand for ABS(Z( variable ))"
-msgstr "Abreviação prática para ABS(Z( variável ))"
+msgstr "Abreviação prática para ABS(Z( variable ))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.ts:103
 msgid "Convenience short-hand for MAX(ABSIQR( variable 1, variable 2, … ))"
-msgstr "Abreviação prática para MAX(ABSAIQ( variável 1, variável 2, … ))"
+msgstr "Atalho prático para MAX(ABSAIQ( variable 1, variable 2, … ))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.ts:104
 msgid "Convenience short-hand for MAX(ABSZ( variable 1, variable 2, … ))"
-msgstr "Abreviação prática para MAX(ABSZ( variável 1, variável2, ... ))"
+msgstr "Atalho prático para MAX(ABSZ( variable 1, variable 2, ... ))"
 
 #: jamovi/client/main/vareditor/formulatoolbar.ts:156
 msgid "Converts a number to an integer."
@@ -739,7 +739,7 @@ msgstr "Deletar"
 #: jamovi/client/main/viewcontroller.ts:302
 msgid "Delete column '{columnName}'?"
 msgid_plural "Delete {n} columns?"
-msgstr[0] "Deletar coluna '{Nomedacolun}'?"
+msgstr[0] "Deletar coluna '{columnName}'?"
 msgstr[1] "Deletar {n} colunas?"
 
 #: jamovi/client/main/contextmenu/contextmenus.ts:122
@@ -772,7 +772,7 @@ msgstr "Deletar variáveis selecionadas"
 
 #: jamovi/client/main/vareditor/transformlistitem.ts:44
 msgid "Delete transform  - {transformName}"
-msgstr "Deletar transformação  - {Nomedatransformação}"
+msgstr "Deletar transformação  - {transformName}"
 
 #: jamovi/client/main/contextmenu/contextmenus.ts:74
 msgid "Delete Variable"
@@ -804,7 +804,7 @@ msgid ""
 msgstr ""
 "Determina se qualquer um dos itens aparecem em em1, em2, em3, .... Perceba "
 "que a maioria destes argumentos são opicionais -- é possível simplismente "
-"usar <b>CONTÉM(agulha, palheiro)</b>."
+"usar <b>CONTAINS(needle, haystack)</b>."
 
 #: jamovi/client/main/ribbon/appmenu.ts:215
 msgid "Developer mode"
@@ -868,7 +868,7 @@ msgstr "Duplicar"
 
 #: jamovi/client/main/vareditor/transformlistitem.ts:41
 msgid "Duplicate transform  - {transformName}"
-msgstr "Duplicar transformação  - {Nomedatransformação}"
+msgstr "Duplicar transformação  - {transformName}"
 
 #: jamovi/client/main/main.ts:220
 #: jamovi/client/main/ribbon/annotationtab.ts:116
@@ -888,7 +888,7 @@ msgstr "Editar filtros"
 
 #: jamovi/client/main/vareditor/transformlistitem.ts:38
 msgid "Edit transform - {transformName}"
-msgstr "Editar transformação - {Nomedatransformação}"
+msgstr "Editar transformação - {transformName}"
 
 #: jamovi/client/main/contextmenu/contextmenus.ts:126
 #: jamovi/client/main/contextmenu/contextmenus.ts:141
@@ -984,7 +984,7 @@ msgstr "Exportado"
 
 #: jamovi/client/main/instance.ts:540
 msgid "Exported to '{filename}'"
-msgstr "Exportado para '{nomedoarquivo}'"
+msgstr "Exportado para '{filename}'"
 
 #: jamovi/client/main/ribbon/analysetab.ts:207
 #: jamovi/client/main/ribbon/plotstab.ts:250
@@ -1225,7 +1225,7 @@ msgstr "Esconder biblioteca"
 
 #: jamovi/client/main/store/pagemodules.ts:331
 msgid "Hide module {moduleName} from the Analyses ribbon"
-msgstr "Esconder módulo {Nomedomódulo} da faixa de Alálises"
+msgstr "Esconder módulo {moduleName} da faixa de Alálises"
 
 #: jamovi/client/analysisui/main.ts:297
 msgid "Hide options"
@@ -1277,7 +1277,7 @@ msgstr "Imagem"
 
 #: jamovi/client/resultsview/image.ts:233
 msgid "Image resized to {width} by {height}"
-msgstr "Imagem redimensionada para {largura} por {altura}"
+msgstr "Imagem redimensionada para {width} por {height}"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:311
 #: jamovi/client/main/ribbon/appmenu.ts:186
@@ -1353,7 +1353,7 @@ msgstr "Instalar"
 
 #: jamovi/client/main/store/pagemodules.ts:300
 msgid "Install module {moduleName} version {version}"
-msgstr "Instalar módulo {Nomedomódulo} versão {versão}"
+msgstr "Instalar módulo {moduleName} versão {version}"
 
 #: jamovi/client/main/store.ts:60
 #: jamovi/client/main/store/pagemodules.ts:303
@@ -1379,7 +1379,7 @@ msgstr "Instalando {count} módulos"
 
 #: jamovi/client/main/store/pagemodules.ts:438
 msgid "Installing {module}"
-msgstr "Instalando {módulo}"
+msgstr "Instalando {module}"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:620
 msgid "Installing 1 module"
@@ -1532,7 +1532,7 @@ msgstr "Gerenciar itens instalados"
 
 #: jamovi/client/analysisui/variableslistbox.ts:119
 msgid "Max: {count}"
-msgstr "Max: {contagem}"
+msgstr "Max: {count}"
 
 #: jamovi/client/main/editors/transformeditor.ts:211
 #: jamovi/client/main/vareditor/datavarwidget.ts:328
@@ -1557,7 +1557,7 @@ msgstr "Valores faltando"
 
 #: jamovi/client/main/store/pagemodules.ts:304
 msgid "Module {moduleName} is installed"
-msgstr "Módulo {Nomedomódulo} está instalado"
+msgstr "Módulo {moduleName} está instalado"
 
 #: jamovi/client/main/store/pagemodules.ts:442
 msgid "Module installed"
@@ -1981,7 +1981,7 @@ msgstr "Remover itens de {0}"
 
 #: jamovi/client/main/store/pagemodules.ts:294
 msgid "Remove module {moduleName}"
-msgstr "Remover módulo {Nomedomódulo}"
+msgstr "Remover módulo {moduleName}"
 
 #: jamovi/client/main/vareditor/filterwidget.ts:445
 msgid "Remove nested filter"
@@ -2173,7 +2173,7 @@ msgstr "Arredonda casa valor para o número inteiro abaixo"
 #: jamovi/client/main/viewcontroller.ts:364
 msgid "row {index} deleted."
 msgid_plural "{n} rows deleted."
-msgstr[0] "linha {índice} deletada."
+msgstr[0] "linha {index} deletada."
 msgstr[1] "{n} linhas deletadas."
 
 #: jamovi/client/main/tableview.ts:214
@@ -2217,7 +2217,7 @@ msgstr "Salvar Como"
 
 #: jamovi/client/main/main.ts:902
 msgid "Save changes to '{title}'?"
-msgstr "Salvar mudanças em '{título}'?"
+msgstr "Salvar mudanças em '{title}'?"
 
 #: jamovi/client/main/instance.ts:557
 #: jamovi/client/main/instance.ts:631
@@ -2230,7 +2230,7 @@ msgstr "Salvar projeto"
 
 #: jamovi/client/main/instance.ts:534
 msgid "Saved to '{filename}'"
-msgstr "Salvado em '{nomedoarquivo}'"
+msgstr "Salvado em '{filename}'"
 
 #: jamovi/client/main/instance.ts:498
 msgid "Saving"
