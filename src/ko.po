@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 04:51+0000\n"
-"Last-Translator: Taejoon Park <nei@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 05:30+0000\n"
+"Last-Translator: Jonathon Love <jonathon-"
+"love@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/ko/>\n"
 "Language: ko\n"
@@ -2749,7 +2750,7 @@ msgstr "인식할 수 없는 파일 형식"
 
 #: jamovi/server/jamovi/server/formatio/blank.py
 msgid "Untitled"
-msgstr "제목떨어졌다"
+msgstr "제목 없음"
 
 #: jamovi/client/main/ribbon/appmenu.js:133
 #: jamovi/client/main/store/pagemodules.js:127
