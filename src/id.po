@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 05:31+0000\n"
-"Last-Translator: Stysusss <158248053+stysus@users.noreply.github.com>\n"
+"PO-Revision-Date: 2026-12-16 05:51+0000\n"
+"Last-Translator: Jonathon Love <jonathon-"
+"love@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/id/>\n"
 "Language: id\n"
@@ -944,7 +945,7 @@ msgstr "Sama dengan"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Error"
-msgstr "Error"
+msgstr "Terdapat Kesalahan"
 
 #: jamovi/client/main/backstage.js:980
 msgid "Excel {ext}"
