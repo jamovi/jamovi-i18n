@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 05:31+0000\n"
+"PO-Revision-Date: 2026-12-16 05:51+0000\n"
 "Last-Translator: Ági D <dregelyi.agota@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/hu/>\n"
@@ -584,7 +584,7 @@ msgstr[1] "Több számított változó ({n})"
 
 #: jamovi/client/main/main.js:767
 msgid "Connection failed"
-msgstr "A csatlakozás sikertelen"
+msgstr "Kapcsolat megszakadt"
 
 #: jamovi/client/main/main.js:134
 #: jamovi/client/main/main.js:141
@@ -1749,7 +1749,6 @@ msgid "Missing values"
 msgstr "Hiányzó értékek"
 
 #: jamovi/client/main/editors/missingvalueeditor.js:14
-#, fuzzy
 msgid "Missing Values"
 msgstr "Hiányzó értékek"
 
