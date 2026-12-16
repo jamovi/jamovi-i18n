@@ -9,7 +9,7 @@ msgstr ""
 "<anunenmacker@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "jamovi/jamovi-i18n/pt_BR/>\n"
-"PO-Revision-Date: 2026-12-16 05:31+0000\n"
+"PO-Revision-Date: 2026-12-16 06:51+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: jamovi/server/jamovi/server/column.py
@@ -1549,11 +1549,11 @@ msgstr "Módulo faltando ou incopatível"
 
 #: jamovi/client/main/vareditor/datavarwidget.ts:300
 msgid "Missing values"
-msgstr "Valores faltando"
+msgstr "Valores ausentes"
 
 #: jamovi/client/main/editors/missingvalueeditor.ts:20
 msgid "Missing Values"
-msgstr "Valores faltando"
+msgstr "Valores ausentes"
 
 #: jamovi/client/main/store/pagemodules.ts:304
 msgid "Module {moduleName} is installed"
@@ -2920,7 +2920,7 @@ msgstr "Página Web {ext}"
 #: jamovi/client/resultsview/main.ts:536
 #: jamovi/server/jamovi/server/analyses/weights.py
 msgid "Weights"
-msgstr "Ponderações"
+msgstr "Pesos"
 
 #: jamovi/client/main/vareditor/missingvaluelistitem.ts:46
 msgid "when"
