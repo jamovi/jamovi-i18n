@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 05:51+0000\n"
+"PO-Revision-Date: 2026-12-16 06:51+0000\n"
 "Last-Translator: Oleh Vasylenko "
 "<synapse.ova@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/jamovi/jamovi-"
@@ -957,7 +957,7 @@ msgstr "Excel {ext}"
 
 #: jamovi/client/main/ribbon/analysetab.js:186
 msgid "Exploration"
-msgstr "Дослідження"
+msgstr "Огляд"
 
 #: jamovi/client/main/backstage.js:1231
 #: jamovi/client/main/backstage.js:1323
@@ -1192,7 +1192,7 @@ msgstr "Вітаємо"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1504
 msgid "hidden"
-msgstr "hidden"
+msgstr "приховано"
 
 #: jamovi/client/main/ribbon/appmenu.js:77
 msgid "Hidden"
