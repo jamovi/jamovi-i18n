@@ -1,8 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 05:31+0000\n"
-"Last-Translator: Filip Dechterenko "
-"<fidadoma@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 06:51+0000\n"
+"Last-Translator: Michal Várady <majkl82@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/jamovi/jamovi-i18n/"
 "cs/>\n"
 "Language: cs\n"
@@ -1997,7 +1996,7 @@ msgstr "Je vyžadován restart"
 #: jamovi/server/jamovi/server/analyses.py
 #: jamovi/server/jamovi/server/instance.py
 msgid "Results"
-msgstr "Výsledek"
+msgstr "Výsledky"
 
 #: jamovi/client/main/vareditor/editorwidget.js:101
 msgid "Retain unused levels in analyses"
@@ -2405,7 +2404,7 @@ msgstr "Výchozí nastavení systému"
 
 #: jamovi/client/main/ribbon/analysetab.js:187
 msgid "T-Tests"
-msgstr "T-Testy"
+msgstr "T-testy"
 
 #: jamovi/client/resultsview/table.js:184
 msgid "Table"
