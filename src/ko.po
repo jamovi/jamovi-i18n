@@ -1,8 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-16 05:30+0000\n"
-"Last-Translator: Jonathon Love <jonathon-"
-"love@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Taejoon Park <nei@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/ko/>\n"
 "Language: ko\n"
@@ -14,15 +13,15 @@ msgstr ""
 
 #: jamovi/server/jamovi/server/column.py
 msgid "'{}' is in error"
-msgstr "'{}'가 오류입니다"
+msgstr "'{}'에 오류가 있습니다"
 
 #: jamovi/server/jamovi/server/compute/checker.py
 msgid ""
 "'{}' is not an argument for {}()\n"
 "(If you're wanting to test equality, use two equal signs '==')"
 msgstr ""
-"‘{}’ 은(는) {}()에 대한 인수가 아닙니다.\n"
-"(동등성을 테스트하려면 두 개의 등호 ‘==‘를 사용하십시오)"
+"'{}'은(는) {}() 함수의 인수가 아닙니다.\n"
+"(값이 같은지 비교하려면 등호 두 개('==')를 사용하십시오.)"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:33
 msgid "(auto)"
@@ -38,11 +37,11 @@ msgstr "(이것은 Safari와 iPad의 특징입니다)"
 
 #: jamovi/client/main/contextmenu/contextmenus.ts:189
 msgid "{} Options:"
-msgstr "{} 선택사항:"
+msgstr "{} 옵션:"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:448
 msgid "{0} directory contents"
-msgstr "{0} 디렉토리 내용"
+msgstr "{0} 폴더 내용"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:947
 msgid "{analysisCount} analyses"
@@ -50,7 +49,7 @@ msgstr "분석 {analysisCount}개"
 
 #: jamovi/client/main/tableview.js:1164
 msgid "{columnType} columns may not be edited."
-msgstr "{columnType} 이 열들은 편집할 수 없습니다."
+msgstr "{columnType} 열은 편집할 수 없습니다."
 
 #: jamovi/client/analysisui/formatdef.js:116
 #: jamovi/client/analysisui/formatdef.js:271
@@ -141,7 +140,7 @@ msgstr "{list}에서 {vars} 변수가 제거되었습니다."
 
 #: jamovi/client/main/ribbon/appmenu.js:262
 msgid "A change of language requires jamovi to be restarted"
-msgstr "언어를 변경하려면 Jamovi를 다시 시작해야 합니다"
+msgstr "언어를 변경하려면 jamovi를 다시 시작해야 합니다"
 
 #: jamovi/server/jamovi/server/formatio/omv.py
 msgid "A newer version of jamovi is required"
@@ -153,7 +152,7 @@ msgstr "{} 정보"
 
 #: jamovi/client/main/ribbon/appmenu.js:100
 msgid "Accent"
-msgstr "애리"
+msgstr "강조"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid ""
@@ -200,7 +199,7 @@ msgstr "새 필터 추가"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:46
 msgid "Add new level"
-msgstr "새 레벨 추가"
+msgstr "새 수준 추가"
 
 #: jamovi/client/main/ribbon/datatab.js:70
 msgid "Add new rows"
@@ -269,7 +268,7 @@ msgstr "분석"
 #: jamovi/client/resultsview/heading.js:164
 #: jamovi/client/resultsview/heading.js:17
 msgid "Analysis Heading - {title}"
-msgstr "분석 머리하는중 - {title}"
+msgstr "분석 제목 - {title}"
 
 #: jamovi/client/main/vareditor/filterwidget.js:403
 msgid "and"
@@ -339,7 +338,7 @@ msgstr "변경 승인"
 
 #: jamovi/client/main/notification.js:82
 msgid "Approaching plan time limit"
-msgstr "계획 시간 제한에 가까워짐"
+msgstr "요금제 이용 시간 한도에 도달하고 있습니다"
 
 #: jamovi/server/jamovi/server/server.py
 msgid "Authentication failure"
@@ -352,7 +351,7 @@ msgstr "인증 필요"
 #: jamovi/client/main/editors/transformeditor.js:225
 #: jamovi/client/main/vareditor/measurelist.js:44
 msgid "Auto"
-msgstr "오후"
+msgstr "자동"
 
 #: jamovi/client/main/ribbon/annotationtab.js:131
 msgid "Automatic"
@@ -385,7 +384,7 @@ msgstr "대담한"
 
 #: jamovi/client/main/backstage.js:341
 msgid "Browse"
-msgstr "탐색"
+msgstr "찾아보기"
 
 #: jamovi/client/analysisui/fileselector.ts:70
 msgid "Browse…"
@@ -411,7 +410,7 @@ msgstr "취소하는 중"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-integer value to column '{}'"
-msgstr "'{}'었는 작공로 총 신례로 었는 총 신례로 었다."
+msgstr "'{}' 열에 정수가 아닌 값을 입력할 수 없습니다."
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign non-numeric value to column '{}'"
@@ -431,11 +430,11 @@ msgstr "필터된 열 ‘{}’에 할당할 수 없습니다"
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign to recoded column '{}'"
-msgstr "저장된 열 ‘{}’에 할당할 수 없습니다"
+msgstr "변환된 열 '{}'에 값을 입력할 수 없습니다."
 
 #: jamovi/server/jamovi/server/instance.py
 msgid "Cannot assign to these columns."
-msgstr "이 열에 할당할 수 없습니다."
+msgstr "이 열들에는 값을 입력할 수 없습니다."
 
 #: jamovi/client/main/tableview.js:75
 msgid "Cells edited"
@@ -455,7 +454,7 @@ msgstr "순환 참조 감지됨"
 
 #: jamovi/client/main/resultspanel.js:438
 msgid "Clear selection"
-msgstr "선택취소"
+msgstr "선택 해제"
 
 #: jamovi/client/main/ribbon/annotationtab.js:106
 #: jamovi/client/main/ribbon/datatab.js:15
@@ -468,15 +467,15 @@ msgstr "종료"
 
 #: jamovi/client/main/backstage.ts:1305
 msgid "Close file menu"
-msgstr "파일 었는 설이 었는"
+msgstr "파일 메뉴 닫기"
 
 #: jamovi/client/main/main.ts:311
 msgid "Close jamovi window"
-msgstr "자모비 창문닫다"
+msgstr "jamovi 창 닫기"
 
 #: jamovi/client/main/ribbon/appmenu.js:49
 msgid "Close preferences"
-msgstr "선호사항들을 닫으십시오"
+msgstr "환경설정 닫기"
 
 #: jamovi/client/main/main.ts:232
 msgid "Close Window"
@@ -974,7 +973,7 @@ msgstr "‘{filename}’ 으로 내보내짐"
 
 #: jamovi/client/main/ribbon/analysetab.js:191
 msgid "Factor"
-msgstr "연디"
+msgstr "요인"
 
 #: jamovi/client/main/main.js:176
 msgid "File"
@@ -1021,7 +1020,7 @@ msgstr "파일 크기가 세션 한도를 초과했습니다"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:212
 msgid "File type"
-msgstr "파일 작공"
+msgstr "파일 형식"
 
 #: jamovi/client/main/dataset.js:1322
 msgid "Filter"
@@ -1075,7 +1074,7 @@ msgstr "자모비 도서관에는 찾는 꼽개가 있어요"
 
 #: jamovi/client/main/main.ts:243
 msgid "Focus on spreadsheet"
-msgstr "었는 텍스트로 지도 수 없음 알 씜 었다."
+msgstr "스프레드시트에 포커스 맞추기"
 
 #: jamovi/client/main/main.ts:262
 msgid "Focus on the variable setup"
@@ -1083,11 +1082,11 @@ msgstr "변수 설정위 위에 집중하다"
 
 #: jamovi/client/main/main.ts:248
 msgid "Focus on variable list"
-msgstr "었는 일 반호로 지도 수 없음 알 씜 었다."
+msgstr "변수 목록에 포커스 맞추기"
 
 #: jamovi/client/main/ribbon/annotationtab.js:119
 msgid "Font"
-msgstr "어디르드"
+msgstr "글꼴"
 
 #: jamovi/client/main/ribbon/annotationtab.js:152
 #: jamovi/client/main/vareditor/computedvarwidget.js:78
@@ -1215,7 +1214,7 @@ msgstr "옵션 숨기기"
 
 #: jamovi/client/main/variableeditor.js:52
 msgid "Hide variable setup"
-msgstr "었는 일 등록 소성 옵는"
+msgstr "변수 설정 숨기기"
 
 #: jamovi/client/main/ribbon/annotationtab.js:130
 msgid "Highlight Color"
@@ -1259,7 +1258,7 @@ msgstr "이미지"
 
 #: jamovi/client/resultsview/image.ts:233
 msgid "Image resized to {width} by {height}"
-msgstr "사진 재크기조정했다 로 {width} {height} 때문이야"
+msgstr "이미지 크기가 {width} x {height}(으)로 조정되었습니다."
 
 #: jamovi/client/main/backstage.js:280
 #: jamovi/client/main/ribbon/appmenu.js:108
@@ -1314,15 +1313,15 @@ msgstr "삽입하기"
 
 #: jamovi/client/main/viewcontroller.js:573
 msgid "Insert how many rows?"
-msgstr "몇 개의 행을 삽입합니까?"
+msgstr "삽입할 행 수:"
 
 #: jamovi/client/main/ribbon/datatab.js:39
 msgid "Insert new computed variable"
-msgstr "새로운 컴퓨터했는 변수 넣어주십시오"
+msgstr "새 계산된 변수 삽입"
 
 #: jamovi/client/main/ribbon/datatab.js:40
 msgid "Insert new transformed variable"
-msgstr "새로운 변종변수 넣으십니다"
+msgstr "새 변환된 변수 삽입"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:23
 #: jamovi/client/main/contextmenu/contextmenus.js:45
@@ -1335,7 +1334,7 @@ msgstr "설치"
 
 #: jamovi/client/main/store/pagemodules.js:240
 msgid "Install module {moduleName} version {version}"
-msgstr "꼽개 설치하다 {moduleName} 판 {version}"
+msgstr "{moduleName} 모듈(버전 {version}) 설치"
 
 #: jamovi/client/main/store.js:35
 #: jamovi/client/main/store/pagemodules.js:121
@@ -1361,7 +1360,7 @@ msgstr "모듈 {count}개 설치하는 중"
 
 #: jamovi/client/main/store/pagemodules.js:364
 msgid "Installing {module}"
-msgstr "설치중인 {module}"
+msgstr "{module} 설치하는 중"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:620
 msgid "Installing 1 module"
@@ -1369,7 +1368,7 @@ msgstr "모듈 1개 설치하는 중"
 
 #: jamovi/client/main/store/pagemodules.js:115
 msgid "Installing modules is not available on your plan"
-msgstr "사용자의 계획에서 모듈 설치를 사용할 수 없습니다"
+msgstr "현재 요금제에서는 모듈을 설치할 수 없습니다"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:32
 msgid "Integer"
@@ -1411,31 +1410,31 @@ msgid ""
 "jamovi is now available in { insert translation language }! (Many thanks to "
 "{ insert your name here (or put a more generic \"the jamovi translation "
 "team\", if you don't want credit) })"
-msgstr "jamovi는 이제 { 한국어 }를 제공합니다! ({Junghee Lee}님 감사합니다)"
+msgstr "jamovi가 이제 한국어를 지원합니다! (jamovi 번역팀에 감사드립니다)"
 
 #: jamovi/client/main/misc/announcements.js:2
 msgid ""
 "jamovi is now available in { insert translation language }! (Many thanks to "
 "@{ insert your twitter handle here (or put a more generic \"the jamovi "
 "translation team\", if you don't want credit) })"
-msgstr "jamovi는 이제 { 한국어 }를 제공합니다! (@{MarongHappy (Junghee Lee)}님 감사합니다)"
+msgstr "jamovi가 이제 한국어를 지원합니다! (jamovi 번역팀에 감사드립니다)"
 
 #: jamovi/client/main/ribbon/analysetab.js:78
 msgid "jamovi library"
-msgstr "자모비 라이브러리"
+msgstr "jamovi 라이브러리"
 
 #: jamovi/client/main/store/pagesideload.js:27
 msgid "jamovi modules"
-msgstr "자모비 모듈"
+msgstr "jamovi 모듈"
 
 #: jamovi/client/main/backstage.js:1030
 #: jamovi/client/main/backstage.js:1053
 msgid "jamovi template {ext}"
-msgstr "자모비 템플릿 {ext}"
+msgstr "jamovi 템플릿 {ext}"
 
 #: jamovi/client/main/backstage.js:977
 msgid "jamovi templates {ext}"
-msgstr "자모비 템플릿들 {ext}"
+msgstr "jamovi 템플릿들 {ext}"
 
 #: jamovi/client/main/backstage.js:985
 msgid "JASP files {ext}"
@@ -1480,20 +1479,20 @@ msgstr "다음보다 작거나 같음"
 #: jamovi/client/analysisui/rmanovafactorscontrol.js:320
 #: jamovi/client/analysisui/rmanovafactorscontrol.js:467
 msgid "Level {0}"
-msgstr "레벨 {0}"
+msgstr "수준 {0}"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:184
 msgid "Level value"
-msgstr "레벨 값"
+msgstr "수준 값"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:48
 #: jamovi/client/main/vareditor/outputvarwidget.js:26
 msgid "Levels"
-msgstr "레벨"
+msgstr "수준"
 
 #: jamovi/client/main/store/pagemodules.js:98
 msgid "Library error"
-msgstr "소성 총서"
+msgstr "라이브러리 오류"
 
 #: jamovi/client/main/ribbon/annotationtab.js:159
 msgid "Link"
@@ -1505,36 +1504,36 @@ msgstr "주 효과"
 
 #: jamovi/client/main/ribbon/analysetab.js:79
 msgid "Manage installed"
-msgstr "설치모듈 관리"
+msgstr "설치된 모듈 관리"
 
 #: jamovi/client/analysisui/variableslistbox.ts:119
 msgid "Max: {count}"
-msgstr "최대는: {count}"
+msgstr "최대: {count}"
 
 #: jamovi/client/main/editors/transformeditor.js:223
 #: jamovi/client/main/vareditor/datavarwidget.js:271
 msgid "Measure type"
-msgstr "척도 유형"
+msgstr "측정 유형"
 
 #: jamovi/client/main/ribbon/appmenu.js:93
 msgid "Minimal"
-msgstr "최소한"
+msgstr "최소"
 
 #: jamovi/client/main/optionspanel.ts:175
 msgid "Missing or incompatible module"
-msgstr "잃어버린것이거나 아니맞은 꼽개"
+msgstr "누락되었거나 호환되지 않는 모듈"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:244
 msgid "Missing values"
-msgstr "결측 값"
+msgstr "결측값"
 
 #: jamovi/client/main/editors/missingvalueeditor.js:14
 msgid "Missing Values"
-msgstr "결측 값"
+msgstr "결측값"
 
 #: jamovi/client/main/store/pagemodules.js:244
 msgid "Module {moduleName} is installed"
-msgstr "꼽개 {moduleName} 는 설치했다입니다"
+msgstr "{moduleName} 모듈이 설치되었습니다"
 
 #: jamovi/client/main/store/pagemodules.js:192
 msgid "Module installed"
@@ -1570,15 +1569,15 @@ msgstr "모듈"
 
 #: jamovi/client/main/main.js:370
 msgid "More info ..."
-msgstr "더 많은 정보 …"
+msgstr "추가 정보..."
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:316
 msgid "Move back directory"
-msgstr "서류철모음집 뒤에 움직이다"
+msgstr "이전 폴더로 이동"
 
 #: jamovi/client/main/backstage/fsentrybrowserview.ts:446
 msgid "Move back from directory {0}"
-msgstr "{0}었는 작공로 었는 설이 었는"
+msgstr "{0} 폴더에서 이전 폴더로 이동"
 
 #: jamovi/client/main/variablesview.js:320
 msgid "Name"
@@ -1591,25 +1590,25 @@ msgstr "업데이트 필요"
 #: jamovi/client/main/backstage.js:1178
 #: jamovi/client/main/backstage.js:1255
 msgid "New"
-msgstr "새로운"
+msgstr "새로 만들기"
 
 #: jamovi/client/main/tableview.js:2479
 #: jamovi/client/main/tableview.js:603
 #: jamovi/client/main/tableview.js:660
 msgid "New column {0}"
-msgstr "새로운열 {0}"
+msgstr "새 열 {0}"
 
 #: jamovi/client/main/vareditor/newvarwidget.js:27
 msgid "New computed variable"
-msgstr "계산된 새 변수"
+msgstr "새 계산된 변수"
 
 #: jamovi/client/main/vareditor/newvarwidget.js:22
 msgid "New data variable"
-msgstr "새로운 데이터 변수"
+msgstr "새 데이터 변수"
 
 #: jamovi/client/main/vareditor/newvarwidget.js:32
 msgid "New transformed variable"
-msgstr "변형된 새로운 변수"
+msgstr "새 변환된 변수"
 
 #: jamovi/client/main/variableeditor.js:52
 msgid "Next variable"
