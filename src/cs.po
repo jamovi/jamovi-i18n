@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-16 05:30+0000\n"
-"Last-Translator: Jan Kremláček <jenda@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Josef Solin <kvokocka@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/jamovi/jamovi-i18n/"
 "cs/>\n"
 "Language: cs\n"
@@ -305,7 +305,7 @@ msgstr "Poznámka k tabulce {name}"
 
 #: jamovi/client/main/ribbon/analysetab.js:188
 msgid "ANOVA"
-msgstr "ANOVA"
+msgstr "ANARO"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:102
 #: jamovi/client/main/contextmenu/contextmenus.js:106
