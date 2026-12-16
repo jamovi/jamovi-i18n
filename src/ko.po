@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 05:30+0000\n"
-"Last-Translator: Taejoon Park <nei@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 06:51+0000\n"
+"Last-Translator: 문광민 <moonkm95@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/ko/>\n"
 "Language: ko\n"
@@ -1176,7 +1176,7 @@ msgstr "안녕하세요"
 
 #: jamovi/client/main/auxiliary/modules/index.ts:1504
 msgid "hidden"
-msgstr "숨김"
+msgstr "은닉"
 
 #: jamovi/client/main/ribbon/appmenu.js:77
 msgid "Hidden"
@@ -1647,7 +1647,7 @@ msgstr "검색어와 일치하는 변수가 없습니다."
 #: jamovi/client/main/vareditor/datavarwidget.js:274
 #: jamovi/client/main/vareditor/measurelist.js:49
 msgid "Nominal"
-msgstr "명명척도"
+msgstr "명목척도"
 
 #: jamovi/client/main/dataset.js:1328
 #: jamovi/client/main/dataset.js:1330
@@ -1822,7 +1822,7 @@ msgstr "스프레드시트에 붙여넣으려면 ctrl-v를 사용하십시오."
 
 #: jamovi/client/resultsview/main.ts:221
 msgid "Plot"
-msgstr ""
+msgstr "그림"
 
 #: jamovi/client/main/ribbon/appmenu.js:92
 msgid "Plot theme"
@@ -2366,7 +2366,7 @@ msgstr "시스템 기본값"
 
 #: jamovi/client/main/ribbon/analysetab.js:187
 msgid "T-Tests"
-msgstr "T-테스트"
+msgstr "t-검정"
 
 #: jamovi/client/resultsview/table.js:184
 msgid "Table"
