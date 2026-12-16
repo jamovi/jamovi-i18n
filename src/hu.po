@@ -1,15 +1,15 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-06-05 04:26+0000\n"
-"Last-Translator: Jonathon Love <jon@thon.cc>\n"
-"Language-Team: Hungarian "
-"<https://hosted.weblate.org/projects/jamovi/jamovi-i18n/hu/>\n"
+"PO-Revision-Date: 2026-12-16 05:31+0000\n"
+"Last-Translator: Ági D <dregelyi.agota@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Hungarian <https://hosted.weblate.org/projects/jamovi/jamovi-"
+"i18n/hu/>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: jamovi/server/jamovi/server/column.py
 #, fuzzy
@@ -725,16 +725,14 @@ msgid "Data files"
 msgstr "Adat fájlok"
 
 #: jamovi/server/jamovi/server/analyses/weights.py
-#, fuzzy
 msgid "Data is unweighted"
 msgstr "Az adat nem súlyozott"
 
 #: jamovi/client/main/backstage.js:1197
 #: jamovi/client/main/backstage.js:1274
 #: jamovi/client/main/utils/pathtools.js:17
-#, fuzzy
 msgid "Data Library"
-msgstr "Adatok könyvtára"
+msgstr "Adat könyvtár"
 
 #: jamovi/client/main/statusbar/statusbar.js:9
 #, fuzzy
@@ -742,7 +740,6 @@ msgid "Data status bar"
 msgstr "Adatok státusz sáv"
 
 #: jamovi/client/main/vareditor/datavarwidget.js:31
-#, fuzzy
 msgid "Data type"
 msgstr "Adattípus"
 
@@ -768,9 +765,8 @@ msgstr "Tizedesjegy"
 
 #: jamovi/client/main/ribbon/appmenu.js:63
 #: jamovi/client/main/ribbon/appmenu.js:70
-#, fuzzy
 msgid "decimal places"
-msgstr "tizedes jegyek"
+msgstr "tizedesjegyek"
 
 #: jamovi/client/main/ribbon/appmenu.ts:133
 #, fuzzy
@@ -789,7 +785,6 @@ msgstr "Alapértelmezett hiányzó értékek"
 #: jamovi/client/main/ribbon/datatab.js:51
 #: jamovi/client/main/ribbon/datatab.js:62
 #: jamovi/client/main/ribbon/variablestab.js:41
-#, fuzzy
 msgid "Delete"
 msgstr "Törlés"
 
@@ -802,15 +797,13 @@ msgstr[1] ""
 
 #: jamovi/client/main/contextmenu/contextmenus.js:120
 #: jamovi/client/main/contextmenu/contextmenus.js:135
-#, fuzzy
 msgid "Delete Filter"
-msgstr "Szürő törlése"
+msgstr "Szűrés törlése"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:28
 #: jamovi/client/main/contextmenu/contextmenus.js:49
-#, fuzzy
 msgid "Delete Row"
-msgstr "Sor eltávolítása"
+msgstr "Sor törlése"
 
 #: jamovi/client/main/viewcontroller.js:322
 #, fuzzy
@@ -839,28 +832,24 @@ msgid "Delete transform  - {transformName}"
 msgstr "Törli a transzformációt - {transformName}"
 
 #: jamovi/client/main/contextmenu/contextmenus.js:74
-#, fuzzy
 msgid "Delete Variable"
 msgid_plural "Delete Variables"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Változó törlése"
+msgstr[1] "Változók törlése"
 
 #: jamovi/client/main/tableview.js:77
-#, fuzzy
 msgid "Deleted"
-msgstr "Törölve"
+msgstr "Törölt"
 
 #: jamovi/client/main/editors/transformeditor.js:61
 #: jamovi/client/main/vareditor/editorwidget.js:68
 #: jamovi/client/main/vareditor/filterwidget.js:507
 #: jamovi/client/main/variablesview.js:321
-#, fuzzy
 msgid "Description"
 msgstr "Leírás"
 
 #: jamovi/client/main/utils/pathtools.js:11
 #: jamovi/server/jamovi/server/instance.py
-#, fuzzy
 msgid "Desktop"
 msgstr "Asztal"
 
@@ -876,9 +865,8 @@ msgstr ""
 "hogy csak <b>CONTAINS(tül, széna)</b> legyen használva."
 
 #: jamovi/client/main/ribbon/appmenu.js:161
-#, fuzzy
 msgid "Developer mode"
-msgstr "Fejlesztői mód"
+msgstr "Fejlesztő mód"
 
 #: jamovi/client/main/utils/pathtools.js:7
 #: jamovi/server/jamovi/server/instance.py
@@ -886,9 +874,8 @@ msgid "Documents"
 msgstr "Dokumentumok"
 
 #: jamovi/client/main/main.js:371
-#, fuzzy
 msgid "Don't enable"
-msgstr "Ne engedélyezze"
+msgstr "Nem érhető el"
 
 #: jamovi/client/main/main.js:643
 #, fuzzy
@@ -912,33 +899,28 @@ msgid "Downloads"
 msgstr "Letöltések"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:152
-#, fuzzy
 msgid ""
 "Draws a sample of n from the variable. i.e. SAMPLE(var, 20), i.e. SAMPLE(1, "
 "20), i.e. SAMPLE('training', 20, 'test')"
 msgstr ""
-"Mintávétletet képez a változóból. pl. MINTAVÉTEL(var, 20), pl. MINTAVÉTEL(1, "
-"20), pl. MINTAVÉTEL('képzés', 20, 'teszt')"
+"Vegyen n elemű mintát a változóból, vagyis SAMPLE(var, 20), vagyis SAMPLE(1, "
+"20), vagyis SAMPLE('training', 20, 'test')"
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:158
-#, fuzzy
 msgid "Draws samples from a Beta distribution."
-msgstr "Mintákat hoz létre egy Beta-eloszlásból."
+msgstr "Mintát ad Béta eloszlásból."
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:160
-#, fuzzy
 msgid "Draws samples from a Gamma distribution."
-msgstr "Mintákat hoz létre Gamma eloszlásból."
+msgstr "Mintát ad Gamma eloszlásból."
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:162
-#, fuzzy
 msgid "Draws samples from a normal (Gaussian) distribution."
-msgstr "Mintákat hoz létre egy normál (Gauss-) eloszlásból."
+msgstr "Mintát ad normális (Gauss) eloszlásból."
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:164
-#, fuzzy
 msgid "Draws samples from a uniform distribution."
-msgstr "Mintákat hoz létre egy egyenletes eloszlásból."
+msgstr "Mintát ad egyenletes eloszlásból."
 
 #: jamovi/client/resultsview/group.js:215
 #, fuzzy
@@ -958,7 +940,6 @@ msgstr "Transzformáció öntése - {transformName}"
 #: jamovi/client/main/ribbon/variablestab.js:23
 #: jamovi/client/main/tableview.js:1173
 #: jamovi/client/main/tableview.js:1283
-#, fuzzy
 msgid "Edit"
 msgstr "Szerkesztés"
 
@@ -975,9 +956,8 @@ msgstr "Átalakítás szerkesztése - {transformName}"
 #: jamovi/client/main/contextmenu/contextmenus.js:124
 #: jamovi/client/main/contextmenu/contextmenus.js:139
 #: jamovi/client/main/vareditor/recodedvarwidget.js:33
-#, fuzzy
 msgid "Edit..."
-msgstr "Szerkesztés..."
+msgstr "Szerkeszt..."
 
 #: jamovi/client/main/editors/transformeditor.js:360
 #: jamovi/client/main/editors/transformeditor.js:417
