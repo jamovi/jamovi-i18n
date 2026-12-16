@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 05:30+0000\n"
+"PO-Revision-Date: 2026-12-16 05:51+0000\n"
 "Last-Translator: Oleh Vasylenko "
 "<synapse.ova@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/jamovi/jamovi-"
@@ -957,7 +957,7 @@ msgstr "Excel {ext}"
 
 #: jamovi/client/main/ribbon/analysetab.js:186
 msgid "Exploration"
-msgstr "Огляд"
+msgstr "Дослідження"
 
 #: jamovi/client/main/backstage.js:1231
 #: jamovi/client/main/backstage.js:1323
@@ -1680,7 +1680,7 @@ msgstr "Номінальний"
 #: jamovi/client/main/vareditor/variablelist.js:15
 #: jamovi/client/main/vareditor/variablelist.js:20
 msgid "None"
-msgstr "Жодне"
+msgstr "Немає"
 
 #: jamovi/server/jamovi/server/utils/zipverify.py
 msgid "not a valid module file"
