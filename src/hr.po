@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-17 23:47+0000\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
 "Last-Translator: Milo Ivir <milotype@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/hr/>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Status: production\n"
 
 #: jamovi/server/jamovi/server/column.py
@@ -2009,7 +2009,7 @@ msgid ""
 "than 1.5 are outside the whiskers."
 msgstr ""
 "Opisuje je li varijabla predstavlja odstupanje prema interkvartilnom rasponu "
-"(IQR): Ako vrijednost unutar kutije kutijastog dijagrama vraća 0, apsolutne "
+"(IQR): Ako vrijednost unutar kutije Boxplot dijagrama vraća 0, apsolutne "
 "vrijednosti veće od 1,5 su izvan kutije."
 
 #: jamovi/client/main/vareditor/formulatoolbar.js:50
