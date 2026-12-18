@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-16 06:51+0000\n"
-"Last-Translator: 문광민 <moonkm95@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-18 08:51+0000\n"
+"Last-Translator: justcontributor <kty5663@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/jamovi/jamovi-"
 "i18n/ko/>\n"
 "Language: ko\n"
@@ -246,7 +246,7 @@ msgstr "예기치 않은 오류가 발생했고 jamovi 프로그램을 닫아야
 
 #: jamovi/server/jamovi/server/syncs/http.py
 msgid "An unexpected error occurred"
-msgstr ""
+msgstr "알 수 없는 오류가 발생했습니다"
 
 #: jamovi/client/main/ribbon/analysetab.js:11
 #: jamovi/client/main/ribbon/analysetab.js:58
